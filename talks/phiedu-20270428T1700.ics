@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//University of Birmingham Talks//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Encountering the strange\, confronting the difficult: philosop
+ hers of education against the tide?
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:phiedu-20270428T1700@talks.birmingham.prototype
+DTSTAMP:20261129T102522Z
+DTSTART:20270428T160000Z
+DTEND:20270428T173000Z
+SUMMARY:Encountering the strange\, confronting the difficult: philosophers 
+ of education against the tide? (Nicki Hedge (University of Glasgow))
+LOCATION:Education Building
+DESCRIPTION:Nicki Hedge (University of Glasgow)\nPhilosophy of Education Re
+ search Seminars\n\nWith speaker Nicki Hedge\, from the University of Glasg
+ ow\n\nDetails: https://www.birmingham.ac.uk/events/encountering-the-strang
+ e-confronting-the-difficult-philosophers-of-education-against-the-tide
+CATEGORIES:Philosophy of Education Research Seminars
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/encountering-the-strange-confrontin
+ g-the-difficult-philosophers-of-education-against-the-tide
+END:VEVENT
+END:VCALENDAR
