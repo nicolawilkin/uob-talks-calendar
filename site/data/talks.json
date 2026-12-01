@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T11:36:23Z",
+ "generated": "2026-12-01T19:18:14Z",
  "term": {
   "name": "Autumn term 2026",
   "start": "2026-09-21",
@@ -26,7 +26,7 @@
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
    "status": "ok",
    "error": "",
-   "termCount": 3,
+   "termCount": 2,
    "next": "2026-12-02T13:00:00"
   },
   {
@@ -47,7 +47,7 @@
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
    "status": "ok",
    "error": "",
-   "termCount": 5,
+   "termCount": 3,
    "next": "2026-12-02T13:00:00"
   },
   {
@@ -67,7 +67,7 @@
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
    "status": "ok",
    "error": "",
-   "termCount": 4,
+   "termCount": 3,
    "next": "2026-12-02T17:30:00"
   },
   {
@@ -88,7 +88,7 @@
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
    "status": "quiet",
    "error": "",
-   "termCount": 3,
+   "termCount": 1,
    "next": null
   },
   {
@@ -108,7 +108,7 @@
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
    "status": "ok",
    "error": "",
-   "termCount": 2,
+   "termCount": 1,
    "next": "2027-01-20T17:00:00"
   },
   {
@@ -128,7 +128,7 @@
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
    "status": "quiet",
    "error": "",
-   "termCount": 1,
+   "termCount": 0,
    "next": null
   },
   {
@@ -268,7 +268,7 @@
    "status": "ok",
    "error": "",
    "termCount": 10,
-   "next": "2026-12-01T13:00:00"
+   "next": "2026-12-08T13:00:00"
   },
   {
    "id": "popmaths",
@@ -326,7 +326,7 @@
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
    "status": "quiet",
    "error": "",
-   "termCount": 2,
+   "termCount": 1,
    "next": null
   },
   {
@@ -404,7 +404,7 @@
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
    "status": "quiet",
    "error": "",
-   "termCount": 2,
+   "termCount": 1,
    "next": null
   },
   {
@@ -718,7 +718,7 @@
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
    "status": "quiet",
    "error": "",
-   "termCount": 4,
+   "termCount": 2,
    "next": null
   },
   {
@@ -758,7 +758,7 @@
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
    "status": "quiet",
    "error": "",
-   "termCount": 2,
+   "termCount": 1,
    "next": null
   },
   {
@@ -836,7 +836,7 @@
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
    "status": "quiet",
    "error": "",
-   "termCount": 1,
+   "termCount": 0,
    "next": null
   },
   {
@@ -855,7 +855,7 @@
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
    "status": "ok",
    "error": "",
-   "termCount": 1,
+   "termCount": 0,
    "next": "2027-01-13T18:00:00"
   }
  ],
@@ -968,40 +968,6 @@
    "id": "iop-20261006T1930"
   },
   {
-   "title": "Compassion or Complicity? Emotional scripts in Diodorus Siculus",
-   "speaker": "Lisa Hau",
-   "start": "2026-10-07T13:00:00",
-   "end": "2026-10-07T14:30:00",
-   "location": "Muirhead Tower",
-   "online": true,
-   "description": "With speaker Lisa Hau, from the University of Glasgow",
-   "url": "https://www.birmingham.ac.uk/events/compassion-or-complicity-emotional-scripts-in-diodorus-siculus",
-   "cancelled": false,
-   "series": "caha",
-   "speaker_affiliation": "University of Glasgow",
-   "source_key": "https://www.birmingham.ac.uk/events/compassion-or-complicity-emotional-scripts-in-diodorus-siculus#2026-10-07T13:00",
-   "startUtc": "2026-10-07T12:00:00Z",
-   "endUtc": "2026-10-07T13:30:00Z",
-   "id": "caha-20261007T1300"
-  },
-  {
-   "title": "Afloat: Small Boats, Swell and Seaspray (2026)",
-   "speaker": "David Gange",
-   "start": "2026-10-07T13:00:00",
-   "end": "2026-10-07T14:30:00",
-   "location": "Arts Building",
-   "online": false,
-   "description": "Join David Gange on a seabound journey along Atlantic coasts and islands exploring places and ways of life that have been built on small rowed or paddled boats.",
-   "url": "https://www.birmingham.ac.uk/events/book-talk-david-gange-afloat-small-boats-swell-and-seaspray-2026",
-   "cancelled": false,
-   "series": "histbook",
-   "speaker_affiliation": "",
-   "source_key": "https://www.birmingham.ac.uk/events/book-talk-david-gange-afloat-small-boats-swell-and-seaspray-2026#2026-10-07T13:00",
-   "startUtc": "2026-10-07T12:00:00Z",
-   "endUtc": "2026-10-07T13:30:00Z",
-   "id": "histbook-20261007T1300"
-  },
-  {
    "title": "Spin-orbit physics in two-dimensional semiconductors",
    "speaker": "Igor Rozhanskiy",
    "start": "2026-10-08T13:15:00",
@@ -1018,57 +984,6 @@
    "startUtc": "2026-10-08T12:15:00Z",
    "endUtc": "2026-10-08T13:30:00Z",
    "id": "tp-20261008T1315"
-  },
-  {
-   "title": "Infinite Life",
-   "speaker": "Jules Howard",
-   "start": "2026-10-08T19:00:00",
-   "end": "2026-10-08T20:30:00",
-   "location": "Shireland Collegiate Academy",
-   "online": false,
-   "description": "Professor Alice Roberts hosts zoologist Jules Howard as he reveals the extraordinary evolutionary story of eggs in a lecture for ages eight and above.",
-   "url": "https://www.birmingham.ac.uk/events/keith-palmer-lecture-2026-jules-howard",
-   "cancelled": false,
-   "series": "keithpalmer",
-   "speaker_affiliation": "",
-   "source_key": "https://www.birmingham.ac.uk/events/keith-palmer-lecture-2026-jules-howard#2026-10-08T19:00",
-   "startUtc": "2026-10-08T18:00:00Z",
-   "endUtc": "2026-10-08T19:30:00Z",
-   "id": "keithpalmer-20261008T1900"
-  },
-  {
-   "title": "Bringing Birmingham to You: Dr Huw Macartney",
-   "speaker": "Dr Huw Macartney",
-   "start": "2026-10-13T16:30:00",
-   "end": "2026-10-13T17:45:00",
-   "location": "",
-   "online": true,
-   "description": "Join Dr Huw Macartney for a special talk about his new book on the House of Lords, exploring elite power and its influence on British government.",
-   "url": "https://www.birmingham.ac.uk/events/bringing-birmingham-to-you-dr-huw-macartney",
-   "cancelled": false,
-   "series": "bbty",
-   "speaker_affiliation": "",
-   "source_key": "https://www.birmingham.ac.uk/events/bringing-birmingham-to-you-dr-huw-macartney#2026-10-13T16:30",
-   "startUtc": "2026-10-13T15:30:00Z",
-   "endUtc": "2026-10-13T16:45:00Z",
-   "id": "bbty-20261013T1630"
-  },
-  {
-   "title": "Why place matters: Understanding and tackling rural mental health inequalities",
-   "speaker": "Professor Elizabeth Hughes",
-   "start": "2026-10-14T12:30:00",
-   "end": "2026-10-14T13:30:00",
-   "location": "Gisbert Kapp Building",
-   "online": true,
-   "description": "Professor Elizabeth Hughes, University of Worcester - 'Why place matters: Understanding and tackling rural mental health inequalities'",
-   "url": "https://www.birmingham.ac.uk/events/institute-for-mental-health-seminar-series-copy-1",
-   "cancelled": false,
-   "series": "imh",
-   "speaker_affiliation": "University of Worcester",
-   "source_key": "https://www.birmingham.ac.uk/events/institute-for-mental-health-seminar-series-copy-1#2026-10-14T12:30",
-   "startUtc": "2026-10-14T11:30:00Z",
-   "endUtc": "2026-10-14T12:30:00Z",
-   "id": "imh-20261014T1230"
   },
   {
    "title": "Time-evolution of closed, thermalising quantum systems",
@@ -1089,40 +1004,6 @@
    "id": "tp-20261015T1315"
   },
   {
-   "title": "How to have a (decolonial) rock in the family: questioning geology, race and empire",
-   "speaker": "Professor Kathryn Yusoff.",
-   "start": "2026-10-15T18:00:00",
-   "end": "2026-10-15T20:00:00",
-   "location": "Lapworth Museum",
-   "online": false,
-   "description": "Join us for a special Lapworth Lecture as part of Black History Month with Professor Kathryn Yusoff.",
-   "url": "https://www.birmingham.ac.uk/events/lapworth-lecture-how-to-have-a-decolonial-rock-in-the-family-questioning-geology-race-and-empire",
-   "cancelled": false,
-   "series": "lapworth",
-   "speaker_affiliation": "",
-   "source_key": "https://www.birmingham.ac.uk/events/lapworth-lecture-how-to-have-a-decolonial-rock-in-the-family-questioning-geology-race-and-empire#2026-10-15T18:00",
-   "startUtc": "2026-10-15T17:00:00Z",
-   "endUtc": "2026-10-15T19:00:00Z",
-   "id": "lapworth-20261015T1800"
-  },
-  {
-   "title": "When the ground moves (and we miss it): what satellites can (and can’t) tell us about landslides",
-   "speaker": "Dr Benedetta Dini",
-   "start": "2026-10-19T17:30:00",
-   "end": "2026-10-19T18:30:00",
-   "location": "Aston Webb Dome & Semi-Circle",
-   "online": true,
-   "description": "Lapworth Lecture by Dr Benedetta Dini: When the ground moves (and we miss it): what satellites can (and can’t) tell us about landslides.",
-   "url": "https://www.birmingham.ac.uk/events/lapworth-lecture-dr-benedetta-dini",
-   "cancelled": false,
-   "series": "lapworth",
-   "speaker_affiliation": "",
-   "source_key": "https://www.birmingham.ac.uk/events/lapworth-lecture-dr-benedetta-dini#2026-10-19T17:30",
-   "startUtc": "2026-10-19T16:30:00Z",
-   "endUtc": "2026-10-19T17:30:00Z",
-   "id": "lapworth-20261019T1730"
-  },
-  {
    "title": "Contact Transfer of Liquids Between Impermeable Rigid Surfaces",
    "speaker": "George Fortune",
    "start": "2026-10-20T12:00:00",
@@ -1141,108 +1022,6 @@
    "id": "am-20261020T1200"
   },
   {
-   "title": "CHASM seminar: Life beyond work",
-   "speaker": "",
-   "start": "2026-10-20T13:00:00",
-   "end": "2026-10-20T14:00:00",
-   "location": "",
-   "online": true,
-   "description": "Join this CHASM seminar exploring Brazil’s Life Beyond Work movement and the growing campaign against the 6x1 work schedule.",
-   "url": "https://www.birmingham.ac.uk/events/chasm-seminar-life-beyond-work",
-   "cancelled": false,
-   "series": "chasm",
-   "speaker_affiliation": "",
-   "source_key": "https://www.birmingham.ac.uk/events/chasm-seminar-life-beyond-work#2026-10-20T13:00",
-   "startUtc": "2026-10-20T12:00:00Z",
-   "endUtc": "2026-10-20T13:00:00Z",
-   "id": "chasm-20261020T1300"
-  },
-  {
-   "title": "Expense the maids but not chairs: Deductible logics in comparative perspective",
-   "speaker": "Dr Miranda Sheild Johansson",
-   "start": "2026-10-21T13:00:00",
-   "end": "2026-10-21T14:30:00",
-   "location": "Arts Building",
-   "online": true,
-   "description": "Join guest speaker Dr Miranda Sheild Johansson (University College London) for this edition of the DASAtalks seminar series.",
-   "url": "https://www.birmingham.ac.uk/events/expense-the-maids-but-not-chairs-deductible-logics-in-comparative-perspective",
-   "cancelled": false,
-   "series": "dasa",
-   "speaker_affiliation": "University College London",
-   "source_key": "https://www.birmingham.ac.uk/events/expense-the-maids-but-not-chairs-deductible-logics-in-comparative-perspective#2026-10-21T13:00",
-   "startUtc": "2026-10-21T12:00:00Z",
-   "endUtc": "2026-10-21T13:30:00Z",
-   "id": "dasa-20261021T1300"
-  },
-  {
-   "title": "Religion and the citizenship in mid-Republican Rome",
-   "speaker": "Denis Feeney",
-   "start": "2026-10-21T13:00:00",
-   "end": "2026-10-21T14:30:00",
-   "location": "Nuffield",
-   "online": false,
-   "description": "With speaker Denis Feeney, from Princeton (USA).",
-   "url": "https://www.birmingham.ac.uk/events/religion-and-the-citizenship-in-mid-republican-rome",
-   "cancelled": false,
-   "series": "caha",
-   "speaker_affiliation": "Princeton (USA)",
-   "source_key": "https://www.birmingham.ac.uk/events/religion-and-the-citizenship-in-mid-republican-rome#2026-10-21T13:00",
-   "startUtc": "2026-10-21T12:00:00Z",
-   "endUtc": "2026-10-21T13:30:00Z",
-   "id": "caha-20261021T1300"
-  },
-  {
-   "title": "A History of Terrorism in Canada (2026)",
-   "speaker": "Steve Hewitt",
-   "start": "2026-10-21T13:00:00",
-   "end": "2026-10-21T14:00:00",
-   "location": "",
-   "online": false,
-   "description": "Canada is often viewed as a peaceful nation, yet this book reveals a long and continuous record of politically and ideologically motivated violence.",
-   "url": "https://www.birmingham.ac.uk/events/book-talk-by-steve-hewitt-a-history-of-terrorism-in-canada-2026",
-   "cancelled": false,
-   "series": "histbook",
-   "speaker_affiliation": "",
-   "source_key": "https://www.birmingham.ac.uk/events/book-talk-by-steve-hewitt-a-history-of-terrorism-in-canada-2026#2026-10-21T13:00",
-   "startUtc": "2026-10-21T12:00:00Z",
-   "endUtc": "2026-10-21T13:00:00Z",
-   "id": "histbook-20261021T1300"
-  },
-  {
-   "title": "Armed Ethnographers: (Battle)Field Genealogies of American Anthropology",
-   "speaker": "Oliver Charbonneau",
-   "start": "2026-10-21T16:00:00",
-   "end": "2026-10-21T18:00:00",
-   "location": "Arts Building",
-   "online": false,
-   "description": "Join guest speaker Oliver Charbonneau for his talk on ethnographical observations on the battlefield.",
-   "url": "https://www.birmingham.ac.uk/events/armed-ethnographers-battlefield-genealogies-of-american-anthropology",
-   "cancelled": false,
-   "series": "war",
-   "speaker_affiliation": "",
-   "source_key": "https://www.birmingham.ac.uk/events/armed-ethnographers-battlefield-genealogies-of-american-anthropology#2026-10-21T16:00",
-   "startUtc": "2026-10-21T15:00:00Z",
-   "endUtc": "2026-10-21T17:00:00Z",
-   "id": "war-20261021T1600"
-  },
-  {
-   "title": "Attentiveness in Iris Murdoch’s moral vision: towards a metaphysics of pedagogy",
-   "speaker": "David Halpin",
-   "start": "2026-10-21T17:00:00",
-   "end": "2026-10-21T18:30:00",
-   "location": "Education Building",
-   "online": false,
-   "description": "With speaker David Halpin, from University College London",
-   "url": "https://www.birmingham.ac.uk/events/attentiveness-in-iris-murdochs-moral-vision-towards-a-metaphysics-of-pedagogy",
-   "cancelled": false,
-   "series": "phiedu",
-   "speaker_affiliation": "University College London",
-   "source_key": "https://www.birmingham.ac.uk/events/attentiveness-in-iris-murdochs-moral-vision-towards-a-metaphysics-of-pedagogy#2026-10-21T17:00",
-   "startUtc": "2026-10-21T16:00:00Z",
-   "endUtc": "2026-10-21T17:30:00Z",
-   "id": "phiedu-20261021T1700"
-  },
-  {
    "title": "Off-giant Criticality in the Mean-field Arboreal Gas",
    "speaker": "Tyler Helmuth",
    "start": "2026-10-22T13:00:00",
@@ -1259,23 +1038,6 @@
    "startUtc": "2026-10-22T12:00:00Z",
    "endUtc": "2026-10-22T12:50:00Z",
    "id": "cpa-20261022T1300"
-  },
-  {
-   "title": "When Materials Meet Life: From Composites and Bioactive Glasses to Biomaterials and Biological Interfaces",
-   "speaker": "Professor Artemis Stamboulis",
-   "start": "2026-10-22T17:15:00",
-   "end": "2026-10-22T18:15:00",
-   "location": "Alan Walters Building",
-   "online": false,
-   "description": "Join Professor Artemis Stamboulis, Professor of Biomaterials, as she delivers her inaugural lecture as part of the EPS Inaugural Lecture series.",
-   "url": "https://www.birmingham.ac.uk/events/inaugural-lecture-of-professor-artemis-stamboulis",
-   "cancelled": false,
-   "series": "epsinaug",
-   "speaker_affiliation": "",
-   "source_key": "https://www.birmingham.ac.uk/events/inaugural-lecture-of-professor-artemis-stamboulis#2026-10-22T17:15",
-   "startUtc": "2026-10-22T16:15:00Z",
-   "endUtc": "2026-10-22T17:15:00Z",
-   "id": "epsinaug-20261022T1715"
   },
   {
    "title": "Semantics and intermediate representations of probabilistic programs",
@@ -1329,23 +1091,6 @@
    "startUtc": "2026-10-27T13:00:00Z",
    "endUtc": "2026-10-27T14:00:00Z",
    "id": "sds-20261027T1300"
-  },
-  {
-   "title": "Intuitions: Affective Histories of the Future of Computing",
-   "speaker": "Professor Carolyn Pedwell",
-   "start": "2026-10-28T08:30:00",
-   "end": "2026-10-28T09:30:00",
-   "location": "",
-   "online": true,
-   "description": "This talk explores quantum intuitions that are not only multiple, but also strange, disconcerting, and explicitly counter-intuitive.",
-   "url": "https://www.birmingham.ac.uk/events/digital-emotional-governance",
-   "cancelled": false,
-   "series": "emotions",
-   "speaker_affiliation": "",
-   "source_key": "https://www.birmingham.ac.uk/events/digital-emotional-governance#2026-10-28T08:30",
-   "startUtc": "2026-10-28T08:30:00Z",
-   "endUtc": "2026-10-28T09:30:00Z",
-   "id": "emotions-20261028T0830"
   },
   {
    "title": "Many-body chaos, hydrodynamics and horizon symmetries",
@@ -2424,6 +2169,23 @@
    "startUtc": "2027-02-02T19:30:00Z",
    "endUtc": "2027-02-02T20:30:00Z",
    "id": "iop-20270202T1930"
+  },
+  {
+   "title": "Bringing Birmingham to You: The Science of Healthy Ageing",
+   "speaker": "",
+   "start": "2027-02-10T18:00:00",
+   "end": "2027-02-10T19:00:00",
+   "location": "",
+   "online": true,
+   "description": "This Bringing Birmingham to You event will explore the science of healthy ageing and how everyday habits can have a meaningful impact on our health over time.",
+   "url": "https://www.birmingham.ac.uk/events/bringing-birmingham-to-you-the-science-of-healthy-ageing",
+   "cancelled": false,
+   "series": "bbty",
+   "speaker_affiliation": "",
+   "source_key": "https://www.birmingham.ac.uk/events/bringing-birmingham-to-you-the-science-of-healthy-ageing#2027-02-10T18:00",
+   "startUtc": "2027-02-10T18:00:00Z",
+   "endUtc": "2027-02-10T19:00:00Z",
+   "id": "bbty-20270210T1800"
   },
   {
    "title": "The putative quality of education: the privatisation of the desire to know",

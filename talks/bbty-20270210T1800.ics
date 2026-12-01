@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//University of Birmingham Talks//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bringing Birmingham to You: The Science of Healthy Ageing
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:bbty-20270210T1800@talks.birmingham.prototype
+DTSTAMP:20261201T191814Z
+DTSTART:20270210T180000Z
+DTEND:20270210T190000Z
+SUMMARY:Bringing Birmingham to You: The Science of Healthy Ageing
+LOCATION:Online
+DESCRIPTION:Bringing Birmingham to You\n\nThis Bringing Birmingham to You e
+ vent will explore the science of healthy ageing and how everyday habits ca
+ n have a meaningful impact on our health over time.\n\nDetails: https://ww
+ w.birmingham.ac.uk/events/bringing-birmingham-to-you-the-science-of-health
+ y-ageing
+CATEGORIES:Bringing Birmingham to You
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/bringing-birmingham-to-you-the-scie
+ nce-of-healthy-ageing
+END:VEVENT
+END:VCALENDAR
