@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:pp-20261118T1230@talks.birmingham.prototype
-DTSTAMP:20261201T191814Z
+DTSTAMP:20261203T002948Z
 DTSTART:20261118T123000Z
 DTEND:20261118T133000Z
 SUMMARY:The Timepix4 Beam Telescope (David Bacher (University of Oxford (GB
@@ -33,30 +33,32 @@ URL:https://indico.global/event/18930/
 END:VEVENT
 BEGIN:VEVENT
 UID:pp-20261202T1330@talks.birmingham.prototype
-DTSTAMP:20261201T191814Z
+DTSTAMP:20261203T002948Z
 DTSTART:20261202T133000Z
 DTEND:20261202T143000Z
 SUMMARY:Weak Boson Scattering at the Large Hadron Collider\, Circa 2030 and
-  Beyond.
+  Beyond. (Richard Ruiz (Institute of Nuclear Physics Polish Academy of Sci
+ ences (IFJ PAN)))
 LOCATION:Small Lecture Theatre (Poynting)
-DESCRIPTION:Particle Physics Seminars\n\nThe Large Hadron Collider (LHC) is
-  a remarkable multipurpose accelerator complex. With a proton-proton cente
- r-of-mass energy of 14 TeV\, it allows one to study directly\, in a labora
- tory setting\, the scattering of elementary particles at energies well bey
- ond the electroweak scale. This include the scattering of two incoming W o
- r Z bosons\, a process known as "weak boson scattering" or more broadly as
-  "vector boson scattering" (VBS). While long predicted\, these ultra rare 
- processes were observed for the first time only during Run II and III of t
- he LHC's operation\, and will be a physics driver of the high-luminosity (
- HL-LHC) program.In this talk\, I will give a broad overview of the status 
- and…\n\nDetails: https://indico.global/event/18932/
+DESCRIPTION:Richard Ruiz (Institute of Nuclear Physics Polish Academy of Sc
+ iences (IFJ PAN))\nParticle Physics Seminars\n\nThe Large Hadron Collider 
+ (LHC) is a remarkable multipurpose accelerator complex. With a proton-prot
+ on center-of-mass energy of 14 TeV\, it allows one to study directly\, in 
+ a laboratory setting\, the scattering of elementary particles at energies 
+ well beyond the electroweak scale. This include the scattering of two inco
+ ming W or Z bosons\, a process known as "weak boson scattering" or more br
+ oadly as "vector boson scattering" (VBS). While long predicted\, these ult
+ ra rare processes were observed for the first time only during Run II and 
+ III of the LHC's operation\, and will be a physics driver of the high-lumi
+ nosity (HL-LHC) program.In this talk\, I will give a broad overview of the
+  status and…\n\nDetails: https://indico.global/event/18932/
 CATEGORIES:Particle Physics Seminars
 STATUS:CONFIRMED
 URL:https://indico.global/event/18932/
 END:VEVENT
 BEGIN:VEVENT
 UID:pp-20261209T1330@talks.birmingham.prototype
-DTSTAMP:20261201T191814Z
+DTSTAMP:20261203T002948Z
 DTSTART:20261209T133000Z
 DTEND:20261209T143000Z
 SUMMARY:TRIDENT (Iwan Morton-Blake (Tsung-Dao Lee Institute / Shanghai Jiao

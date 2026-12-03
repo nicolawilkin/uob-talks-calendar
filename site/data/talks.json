@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T19:18:14Z",
+ "generated": "2026-12-03T00:29:48Z",
  "term": {
   "name": "Autumn term 2026",
   "start": "2026-09-21",
@@ -24,10 +24,10 @@
    "entry": "feed",
    "feedType": "uob",
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
-   "status": "ok",
+   "status": "quiet",
    "error": "",
    "termCount": 2,
-   "next": "2026-12-02T13:00:00"
+   "next": null
   },
   {
    "id": "caha",
@@ -45,10 +45,10 @@
    "entry": "feed",
    "feedType": "uob",
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
-   "status": "ok",
+   "status": "quiet",
    "error": "",
    "termCount": 3,
-   "next": "2026-12-02T13:00:00"
+   "next": null
   },
   {
    "id": "war",
@@ -65,10 +65,10 @@
    "entry": "feed",
    "feedType": "uob",
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
-   "status": "ok",
+   "status": "quiet",
    "error": "",
    "termCount": 3,
-   "next": "2026-12-02T17:30:00"
+   "next": null
   },
   {
    "id": "lapworth",
@@ -167,8 +167,8 @@
    "entry": "feed",
    "feedType": "researchseminars",
    "feedUrl": "https://researchseminars.org/seminar/TheoryCSBham/ics",
-   "status": "cached",
-   "error": "URLError: <urlopen error timed out>",
+   "status": "ok",
+   "error": "",
    "termCount": 9,
    "next": "2026-12-04T13:00:00"
   },
@@ -189,7 +189,7 @@
    "status": "ok",
    "error": "",
    "termCount": 3,
-   "next": "2026-12-02T13:30:00"
+   "next": "2026-12-09T13:30:00"
   },
   {
    "id": "tp",
@@ -308,7 +308,7 @@
    "status": "ok",
    "error": "",
    "termCount": 3,
-   "next": "2026-12-01T19:30:00"
+   "next": "2027-02-02T19:30:00"
   },
   {
    "id": "epsinaug",
@@ -907,7 +907,7 @@
    "url": "https://researchseminars.org/talk/TheoryCSBham/84/",
    "cancelled": false,
    "series": "tcs",
-   "speaker_affiliation": "",
+   "speaker_affiliation": "University of Birmingham",
    "source_key": "https://researchseminars.org/talk/TheoryCSBham/84/#2026-10-02T13:00",
    "startUtc": "2026-10-02T12:00:00Z",
    "endUtc": "2026-10-02T13:00:00Z",
@@ -1050,7 +1050,7 @@
    "url": "https://researchseminars.org/talk/TheoryCSBham/85/",
    "cancelled": false,
    "series": "tcs",
-   "speaker_affiliation": "",
+   "speaker_affiliation": "INRIA Paris",
    "source_key": "https://researchseminars.org/talk/TheoryCSBham/85/#2026-10-23T13:00",
    "startUtc": "2026-10-23T12:00:00Z",
    "endUtc": "2026-10-23T13:00:00Z",
@@ -1121,7 +1121,7 @@
    "url": "https://researchseminars.org/talk/TheoryCSBham/86/",
    "cancelled": false,
    "series": "tcs",
-   "speaker_affiliation": "",
+   "speaker_affiliation": "University of Oxford",
    "source_key": "https://researchseminars.org/talk/TheoryCSBham/86/#2026-10-30T13:00",
    "startUtc": "2026-10-30T13:00:00Z",
    "endUtc": "2026-10-30T14:00:00Z",
@@ -1208,7 +1208,7 @@
    "url": "https://researchseminars.org/talk/TheoryCSBham/87/",
    "cancelled": false,
    "series": "tcs",
-   "speaker_affiliation": "",
+   "speaker_affiliation": "University of Birmingham",
    "source_key": "https://researchseminars.org/talk/TheoryCSBham/87/#2026-11-06T13:00",
    "startUtc": "2026-11-06T13:00:00Z",
    "endUtc": "2026-11-06T14:00:00Z",
@@ -1520,7 +1520,7 @@
    "url": "https://researchseminars.org/talk/TheoryCSBham/88/",
    "cancelled": false,
    "series": "tcs",
-   "speaker_affiliation": "",
+   "speaker_affiliation": "University of Birmingham",
    "source_key": "https://researchseminars.org/talk/TheoryCSBham/88/#2026-11-13T13:00",
    "startUtc": "2026-11-13T13:00:00Z",
    "endUtc": "2026-11-13T14:00:00Z",
@@ -1694,7 +1694,7 @@
    "url": "https://researchseminars.org/talk/TheoryCSBham/89/",
    "cancelled": false,
    "series": "tcs",
-   "speaker_affiliation": "",
+   "speaker_affiliation": "University of Liverpool",
    "source_key": "https://researchseminars.org/talk/TheoryCSBham/89/#2026-11-20T13:00",
    "startUtc": "2026-11-20T13:00:00Z",
    "endUtc": "2026-11-20T14:00:00Z",
@@ -1798,7 +1798,7 @@
    "url": "https://researchseminars.org/talk/TheoryCSBham/90/",
    "cancelled": false,
    "series": "tcs",
-   "speaker_affiliation": "",
+   "speaker_affiliation": "University of Edinburgh",
    "source_key": "https://researchseminars.org/talk/TheoryCSBham/90/#2026-11-27T13:00",
    "startUtc": "2026-11-27T13:00:00Z",
    "endUtc": "2026-11-27T14:00:00Z",
@@ -1947,7 +1947,7 @@
   },
   {
    "title": "Weak Boson Scattering at the Large Hadron Collider, Circa 2030 and Beyond.",
-   "speaker": "",
+   "speaker": "Richard Ruiz",
    "start": "2026-12-02T13:30:00",
    "end": "2026-12-02T14:30:00",
    "location": "Small Lecture Theatre (Poynting)",
@@ -1956,7 +1956,7 @@
    "url": "https://indico.global/event/18932/",
    "cancelled": false,
    "series": "pp",
-   "speaker_affiliation": "",
+   "speaker_affiliation": "Institute of Nuclear Physics Polish Academy of Sciences (IFJ PAN)",
    "source_key": "https://indico.global/event/18932/#2026-12-02T13:30",
    "startUtc": "2026-12-02T13:30:00Z",
    "endUtc": "2026-12-02T14:30:00Z",
@@ -1990,7 +1990,7 @@
    "url": "https://researchseminars.org/talk/TheoryCSBham/91/",
    "cancelled": false,
    "series": "tcs",
-   "speaker_affiliation": "",
+   "speaker_affiliation": "University of Oxford",
    "source_key": "https://researchseminars.org/talk/TheoryCSBham/91/#2026-12-04T13:00",
    "startUtc": "2026-12-04T13:00:00Z",
    "endUtc": "2026-12-04T14:00:00Z",
@@ -2094,7 +2094,7 @@
    "url": "https://researchseminars.org/talk/TheoryCSBham/92/",
    "cancelled": false,
    "series": "tcs",
-   "speaker_affiliation": "",
+   "speaker_affiliation": "Open U and Huawei",
    "source_key": "https://researchseminars.org/talk/TheoryCSBham/92/#2026-12-11T13:00",
    "startUtc": "2026-12-11T13:00:00Z",
    "endUtc": "2026-12-11T14:00:00Z",
