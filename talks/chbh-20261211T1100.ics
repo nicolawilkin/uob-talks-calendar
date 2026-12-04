@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//University of Birmingham Talks//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CHBH Seminar Series: Prof Michael Anderson - Adaptive Forgetti
+ ng for Mental Health
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:chbh-20261211T1100@talks.birmingham.prototype
+DTSTAMP:20261204T031242Z
+DTSTART:20261211T110000Z
+DTEND:20261211T120000Z
+SUMMARY:CHBH Seminar Series: Prof Michael Anderson - Adaptive Forgetting fo
+ r Mental Health
+LOCATION:52 Pritchatts Road
+DESCRIPTION:CHBH Seminar Series\n\nTo most people\, forgetting is a human f
+ railty\, something to be avoided. But more often than we realize\, forgett
+ ing is precisely what we want and need to do.\n\nDetails: https://www.birm
+ ingham.ac.uk/events/chbh-seminar-series-prof-michael-anderson-adaptive-for
+ getting-for-mental-health
+CATEGORIES:CHBH Seminar Series
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/chbh-seminar-series-prof-michael-an
+ derson-adaptive-forgetting-for-mental-health
+END:VEVENT
+END:VCALENDAR

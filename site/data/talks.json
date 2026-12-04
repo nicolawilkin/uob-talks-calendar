@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T00:29:48Z",
+ "generated": "2026-12-04T03:12:42Z",
  "term": {
   "name": "Autumn term 2026",
   "start": "2026-09-21",
@@ -343,10 +343,10 @@
    "entry": "feed",
    "feedType": "uob",
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
-   "status": "quiet",
+   "status": "ok",
    "error": "",
-   "termCount": 0,
-   "next": null
+   "termCount": 1,
+   "next": "2026-12-11T11:00:00"
   },
   {
    "id": "brainhealth",
@@ -2082,6 +2082,23 @@
    "startUtc": "2026-12-09T13:30:00Z",
    "endUtc": "2026-12-09T14:30:00Z",
    "id": "pp-20261209T1330"
+  },
+  {
+   "title": "CHBH Seminar Series: Prof Michael Anderson - Adaptive Forgetting for Mental Health",
+   "speaker": "",
+   "start": "2026-12-11T11:00:00",
+   "end": "2026-12-11T12:00:00",
+   "location": "52 Pritchatts Road",
+   "online": true,
+   "description": "To most people, forgetting is a human frailty, something to be avoided. But more often than we realize, forgetting is precisely what we want and need to do.",
+   "url": "https://www.birmingham.ac.uk/events/chbh-seminar-series-prof-michael-anderson-adaptive-forgetting-for-mental-health",
+   "cancelled": false,
+   "series": "chbh",
+   "speaker_affiliation": "",
+   "source_key": "https://www.birmingham.ac.uk/events/chbh-seminar-series-prof-michael-anderson-adaptive-forgetting-for-mental-health#2026-12-11T11:00",
+   "startUtc": "2026-12-11T11:00:00Z",
+   "endUtc": "2026-12-11T12:00:00Z",
+   "id": "chbh-20261211T1100"
   },
   {
    "title": "Title to be announced",
