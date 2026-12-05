@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T03:12:42Z",
+ "generated": "2026-12-05T10:42:42Z",
  "term": {
   "name": "Autumn term 2026",
   "start": "2026-09-21",
@@ -170,7 +170,7 @@
    "status": "ok",
    "error": "",
    "termCount": 9,
-   "next": "2026-12-04T13:00:00"
+   "next": "2026-12-11T13:00:00"
   },
   {
    "id": "pp",
@@ -1985,7 +1985,7 @@
    "start": "2026-12-04T13:00:00",
    "end": "2026-12-04T14:00:00",
    "location": "LG23, Computer Science",
-   "online": true,
+   "online": false,
    "description": "Algebraically free monoids, and more generally monads, are commonly used to model operations that can be 'folded', such as repeated actions of a set of 'elementary moves'. Notable examples are the writer monad (free over the alphabet set), and the free monad over a graph. In category theory, an algebraically free monoid over an object X is a monoid FX together with a bijection between X-algebras and FX-algebras, with the intuition that FX-algebras are \"just X-algebras where the action is iterated\". In the theory of dynamical systems and Markov chains, algebras can be decategorified to invariant states or invariant measures. Similarly, we can decategorify a monoid object to an idempotent…",
    "url": "https://researchseminars.org/talk/TheoryCSBham/91/",
    "cancelled": false,
@@ -2290,6 +2290,24 @@
    "startUtc": "2027-04-28T16:00:00Z",
    "endUtc": "2027-04-28T17:30:00Z",
    "id": "phiedu-20270428T1700"
+  },
+  {
+   "title": "Neutron Detectors: No Charge? No Problem!",
+   "speaker": "Dr Joseph O'Neill",
+   "start": "2027-05-04T19:30:00",
+   "end": "2027-05-04T20:30:00",
+   "location": "Poynting Large Lecture Theatre, Physics Building (R13)",
+   "description": "Radiation detection plays a vital role in all aspects of nuclear physics, and no form of radiation is quite as intriguing as the neutron. Emitted in a wide range of environments, from the death throes of stars going supernova to the splitting of uranium atoms to generate electricity, the uncharged neutron steadfastly refuses to interact via the electromagnetic force. In this talk, we will introduce the principles of nuclear physics, explain what makes neutrons so difficult to detect, and explore a range of methods used to measure them in both experimental and applied nuclear physics.",
+   "url": "https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-sciences/physics-and-astronomy/outreach-and-schools-liaison/outreach-for-secondary-schools/iop-public-lecture-series",
+   "source": "html-iop",
+   "online": false,
+   "cancelled": false,
+   "series": "iop",
+   "speaker_affiliation": "",
+   "source_key": "https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-sciences/physics-and-astronomy/outreach-and-schools-liaison/outreach-for-secondary-schools/iop-public-lecture-series#2027-05-04T19:30",
+   "startUtc": "2027-05-04T18:30:00Z",
+   "endUtc": "2027-05-04T19:30:00Z",
+   "id": "iop-20270504T1930"
   }
  ]
 }

@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//University of Birmingham Talks//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Neutron Detectors: No Charge? No Problem!
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:iop-20270504T1930@talks.birmingham.prototype
+DTSTAMP:20261205T104242Z
+DTSTART:20270504T183000Z
+DTEND:20270504T193000Z
+SUMMARY:Neutron Detectors: No Charge? No Problem! (Dr Joseph O'Neill)
+LOCATION:Poynting Large Lecture Theatre\, Physics Building (R13)
+DESCRIPTION:Dr Joseph O'Neill\nInstitute of Physics Public Lecture Series\n
+ \nRadiation detection plays a vital role in all aspects of nuclear physics
+ \, and no form of radiation is quite as intriguing as the neutron. Emitted
+  in a wide range of environments\, from the death throes of stars going su
+ pernova to the splitting of uranium atoms to generate electricity\, the un
+ charged neutron steadfastly refuses to interact via the electromagnetic fo
+ rce. In this talk\, we will introduce the principles of nuclear physics\, 
+ explain what makes neutrons so difficult to detect\, and explore a range o
+ f methods used to measure them in both experimental and applied nuclear ph
+ ysics.\n\nDetails: https://www.birmingham.ac.uk/about/college-of-engineeri
+ ng-and-physical-sciences/physics-and-astronomy/outreach-and-schools-liaiso
+ n/outreach-for-secondary-schools/iop-public-lecture-series
+CATEGORIES:Institute of Physics Public Lecture Series
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-
+ sciences/physics-and-astronomy/outreach-and-schools-liaison/outreach-for-s
+ econdary-schools/iop-public-lecture-series
+END:VEVENT
+END:VCALENDAR

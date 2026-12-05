@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:iop-20261006T1930@talks.birmingham.prototype
-DTSTAMP:20261204T031242Z
+DTSTAMP:20261205T104242Z
 DTSTART:20261006T183000Z
 DTEND:20261006T193000Z
 SUMMARY:Mysteries of matter: new experiments to unpick the nature of dark m
@@ -36,7 +36,7 @@ URL:https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-
 END:VEVENT
 BEGIN:VEVENT
 UID:iop-20261103T1930@talks.birmingham.prototype
-DTSTAMP:20261204T031242Z
+DTSTAMP:20261205T104242Z
 DTSTART:20261103T193000Z
 DTEND:20261103T203000Z
 SUMMARY:The Invisible Scanners (Jim Grozier)
@@ -63,7 +63,7 @@ URL:https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-
 END:VEVENT
 BEGIN:VEVENT
 UID:iop-20261201T1930@talks.birmingham.prototype
-DTSTAMP:20261204T031242Z
+DTSTAMP:20261205T104242Z
 DTSTART:20261201T193000Z
 DTEND:20261201T203000Z
 SUMMARY:Is it a star? Is it a planet? No\, it's a brown dwarf! (Dr Jenni Fr
@@ -88,7 +88,7 @@ URL:https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-
 END:VEVENT
 BEGIN:VEVENT
 UID:iop-20270202T1930@talks.birmingham.prototype
-DTSTAMP:20261204T031242Z
+DTSTAMP:20261205T104242Z
 DTSTART:20270202T193000Z
 DTEND:20270202T203000Z
 SUMMARY:Creating the hottest place in the universe: Extreme matter and the 
@@ -106,7 +106,7 @@ URL:https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-
 END:VEVENT
 BEGIN:VEVENT
 UID:iop-20270302T1930@talks.birmingham.prototype
-DTSTAMP:20261204T031242Z
+DTSTAMP:20261205T104242Z
 DTSTART:20270302T193000Z
 DTEND:20270302T203000Z
 SUMMARY:Seeing the invisible: Using light as a tool of discovery (Dr George
@@ -132,7 +132,7 @@ URL:https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-
 END:VEVENT
 BEGIN:VEVENT
 UID:iop-20270413T1930@talks.birmingham.prototype
-DTSTAMP:20261204T031242Z
+DTSTAMP:20261205T104242Z
 DTSTART:20270413T183000Z
 DTEND:20270413T193000Z
 SUMMARY:How to Film the Life of an Electron (Dr Tom Siday)
@@ -150,6 +150,31 @@ DESCRIPTION:Dr Tom Siday\nInstitute of Physics Public Lecture Series\n\nEv
  re.\n\nDetails: https://www.birmingham.ac.uk/about/college-of-engineering-
  and-physical-sciences/physics-and-astronomy/outreach-and-schools-liaison/o
  utreach-for-secondary-schools/iop-public-lecture-series
+CATEGORIES:Institute of Physics Public Lecture Series
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-
+ sciences/physics-and-astronomy/outreach-and-schools-liaison/outreach-for-s
+ econdary-schools/iop-public-lecture-series
+END:VEVENT
+BEGIN:VEVENT
+UID:iop-20270504T1930@talks.birmingham.prototype
+DTSTAMP:20261205T104242Z
+DTSTART:20270504T183000Z
+DTEND:20270504T193000Z
+SUMMARY:Neutron Detectors: No Charge? No Problem! (Dr Joseph O'Neill)
+LOCATION:Poynting Large Lecture Theatre\, Physics Building (R13)
+DESCRIPTION:Dr Joseph O'Neill\nInstitute of Physics Public Lecture Series\n
+ \nRadiation detection plays a vital role in all aspects of nuclear physics
+ \, and no form of radiation is quite as intriguing as the neutron. Emitted
+  in a wide range of environments\, from the death throes of stars going su
+ pernova to the splitting of uranium atoms to generate electricity\, the un
+ charged neutron steadfastly refuses to interact via the electromagnetic fo
+ rce. In this talk\, we will introduce the principles of nuclear physics\, 
+ explain what makes neutrons so difficult to detect\, and explore a range o
+ f methods used to measure them in both experimental and applied nuclear ph
+ ysics.\n\nDetails: https://www.birmingham.ac.uk/about/college-of-engineeri
+ ng-and-physical-sciences/physics-and-astronomy/outreach-and-schools-liaiso
+ n/outreach-for-secondary-schools/iop-public-lecture-series
 CATEGORIES:Institute of Physics Public Lecture Series
 STATUS:CONFIRMED
 URL:https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-
