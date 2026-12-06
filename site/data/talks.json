@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T10:42:42Z",
+ "generated": "2026-12-06T10:24:25Z",
  "term": {
   "name": "Autumn term 2026",
   "start": "2026-09-21",
@@ -108,7 +108,7 @@
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
    "status": "ok",
    "error": "",
-   "termCount": 1,
+   "termCount": 2,
    "next": "2027-01-20T17:00:00"
   },
   {
@@ -1820,6 +1820,23 @@
    "startUtc": "2026-11-27T14:00:00Z",
    "endUtc": "2026-11-27T15:00:00Z",
    "id": "lrn-20261127T1400"
+  },
+  {
+   "title": "Symphony Orchestra and String Orchestra",
+   "speaker": "Ka Ya Lee",
+   "start": "2026-11-29T15:00:00",
+   "end": "2026-11-29T16:30:00",
+   "location": "Bramall Music Building",
+   "online": false,
+   "description": "Enjoy an afternoon of orchestral music performed by the University Symphony Orchestra and String Orchestra.",
+   "url": "https://www.birmingham.ac.uk/events/technological-relationships-who-bears-what-obligations",
+   "cancelled": false,
+   "series": "phiedu",
+   "speaker_affiliation": "University of Hong Kong",
+   "source_key": "https://www.birmingham.ac.uk/events/technological-relationships-who-bears-what-obligations#2026-11-29T15:00",
+   "startUtc": "2026-11-29T15:00:00Z",
+   "endUtc": "2026-11-29T16:30:00Z",
+   "id": "phiedu-20261129T1500"
   },
   {
    "title": "Functional Data Analysis Beyond Curves: Methods and Applications to Brain Imaging",

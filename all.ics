@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:am-20260929T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20260929T120000Z
 DTEND:20260929T130000Z
 SUMMARY:Imprecise Probabilistic Machine Learning: Being Precise about Impre
@@ -24,7 +24,7 @@ URL:https://seminars.mathpages.org/birmingham/applied-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:am-20261006T1200@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261006T110000Z
 DTEND:20261006T120000Z
 SUMMARY:Non-reciprocal Robotic Metamaterials (Jack Binysh (University of Bi
@@ -39,7 +39,7 @@ URL:https://seminars.mathpages.org/birmingham/applied-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:am-20261020T1200@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261020T110000Z
 DTEND:20261020T120000Z
 SUMMARY:Contact Transfer of Liquids Between Impermeable Rigid Surfaces (Geo
@@ -54,7 +54,7 @@ URL:https://seminars.mathpages.org/birmingham/applied-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:am-20261027T1100@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261027T110000Z
 DTEND:20261027T120000Z
 SUMMARY:Modelling accumulation of antimicrobials in bacterial cells (Sandee
@@ -69,7 +69,7 @@ URL:https://seminars.mathpages.org/birmingham/applied-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:am-20261103T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261103T130000Z
 DTEND:20261103T140000Z
 SUMMARY:Title to be announced (Sabina Sloman (University of Birmingham))
@@ -83,7 +83,7 @@ URL:https://seminars.mathpages.org/birmingham/applied-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:am-20261109T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261109T130000Z
 DTEND:20261109T140000Z
 SUMMARY:Title to be announced (Eugene Feinberg (Stony Brook University))
@@ -97,7 +97,7 @@ URL:https://seminars.mathpages.org/birmingham/applied-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:am-20261110T1100@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261110T110000Z
 DTEND:20261110T120000Z
 SUMMARY:Chance and dance with cells’ power plants (Iain Johnston (Univers
@@ -112,7 +112,7 @@ URL:https://seminars.mathpages.org/birmingham/applied-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:am-20261117T1200@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261117T120000Z
 DTEND:20261117T130000Z
 SUMMARY:Lubricated viscous gravity currents (Hannah-May D'Ambrosio (Univers
@@ -127,7 +127,7 @@ URL:https://seminars.mathpages.org/birmingham/applied-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:am-20261208T1200@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261208T120000Z
 DTEND:20261208T130000Z
 SUMMARY:Title to be announced (Cara V. Neal (University College London))
@@ -141,7 +141,7 @@ URL:https://seminars.mathpages.org/birmingham/applied-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:tp-20261001T1315@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261001T121500Z
 DTEND:20261001T133000Z
 SUMMARY:Non-reciprocal Robotic Metamaterials (Jack Binysh (Birmingham Mecha
@@ -156,7 +156,7 @@ URL:https://more.bham.ac.uk/theoretical-physics/talks/
 END:VEVENT
 BEGIN:VEVENT
 UID:tp-20261008T1315@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261008T121500Z
 DTEND:20261008T133000Z
 SUMMARY:Spin-orbit physics in two-dimensional semiconductors (Igor Rozhansk
@@ -170,7 +170,7 @@ URL:https://more.bham.ac.uk/theoretical-physics/talks/
 END:VEVENT
 BEGIN:VEVENT
 UID:tp-20261015T1315@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261015T121500Z
 DTEND:20261015T133000Z
 SUMMARY:Time-evolution of closed\, thermalising quantum systems (Andrew Gre
@@ -184,7 +184,7 @@ URL:https://more.bham.ac.uk/theoretical-physics/talks/
 END:VEVENT
 BEGIN:VEVENT
 UID:tp-20261029T1315@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261029T131500Z
 DTEND:20261029T143000Z
 SUMMARY:Many-body chaos\, hydrodynamics and horizon symmetries (Mike Blake 
@@ -198,7 +198,7 @@ URL:https://more.bham.ac.uk/theoretical-physics/talks/
 END:VEVENT
 BEGIN:VEVENT
 UID:tp-20261111T1315@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261111T131500Z
 DTEND:20261111T143000Z
 SUMMARY:Exact spectral integrability of a finite-channel random Schrödinge
@@ -213,7 +213,7 @@ URL:https://more.bham.ac.uk/theoretical-physics/talks/
 END:VEVENT
 BEGIN:VEVENT
 UID:tp-20261112T1315@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261112T131500Z
 DTEND:20261112T143000Z
 SUMMARY:Magnetic monopoles (Paul Sutcliffe (Durham))
@@ -226,7 +226,7 @@ URL:https://more.bham.ac.uk/theoretical-physics/talks/
 END:VEVENT
 BEGIN:VEVENT
 UID:tp-20261119T1315@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261119T131500Z
 DTEND:20261119T143000Z
 SUMMARY:Operator growth dynamics and the hardness of approximate counterdia
@@ -240,7 +240,7 @@ URL:https://more.bham.ac.uk/theoretical-physics/talks/
 END:VEVENT
 BEGIN:VEVENT
 UID:tp-20261126T1315@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261126T131500Z
 DTEND:20261126T143000Z
 SUMMARY:Quantum memory advantages for stochastic modelling: A tensor networ
@@ -254,7 +254,7 @@ URL:https://more.bham.ac.uk/theoretical-physics/talks/
 END:VEVENT
 BEGIN:VEVENT
 UID:tcs-20261002T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261002T120000Z
 DTEND:20261002T130000Z
 SUMMARY:On the Coalgebraic Linear-Time Semantics of Two-Player Games (Ben P
@@ -278,7 +278,7 @@ URL:https://researchseminars.org/talk/TheoryCSBham/84/
 END:VEVENT
 BEGIN:VEVENT
 UID:tcs-20261023T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261023T120000Z
 DTEND:20261023T130000Z
 SUMMARY:Semantics and intermediate representations of probabilistic program
@@ -302,7 +302,7 @@ URL:https://researchseminars.org/talk/TheoryCSBham/85/
 END:VEVENT
 BEGIN:VEVENT
 UID:tcs-20261030T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261030T130000Z
 DTEND:20261030T140000Z
 SUMMARY:Handlers of Parametrised Algebraic Theories (Jack Liell-Cock (Unive
@@ -326,7 +326,7 @@ URL:https://researchseminars.org/talk/TheoryCSBham/86/
 END:VEVENT
 BEGIN:VEVENT
 UID:tcs-20261106T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261106T130000Z
 DTEND:20261106T140000Z
 SUMMARY:My thoughts on AI and security (Mark Ryan (University of Birmingham
@@ -350,7 +350,7 @@ URL:https://researchseminars.org/talk/TheoryCSBham/87/
 END:VEVENT
 BEGIN:VEVENT
 UID:tcs-20261113T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261113T130000Z
 DTEND:20261113T140000Z
 SUMMARY:Code in the Age of Agents: Bottlenecks\, Languages\, and the New So
@@ -374,7 +374,7 @@ URL:https://researchseminars.org/talk/TheoryCSBham/88/
 END:VEVENT
 BEGIN:VEVENT
 UID:tcs-20261120T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261120T130000Z
 DTEND:20261120T140000Z
 SUMMARY:Space-Efficient Hierholzer (Ziad Ismaili  Alaoui (University of Liv
@@ -398,7 +398,7 @@ URL:https://researchseminars.org/talk/TheoryCSBham/89/
 END:VEVENT
 BEGIN:VEVENT
 UID:tcs-20261127T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261127T130000Z
 DTEND:20261127T140000Z
 SUMMARY:The finitary aspects of Full Ground Local State (Orpheas van Rooij 
@@ -422,7 +422,7 @@ URL:https://researchseminars.org/talk/TheoryCSBham/90/
 END:VEVENT
 BEGIN:VEVENT
 UID:tcs-20261204T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261204T130000Z
 DTEND:20261204T140000Z
 SUMMARY:Algebraically free Markov chains (Paolo Perrone (University of Oxfo
@@ -446,7 +446,7 @@ URL:https://researchseminars.org/talk/TheoryCSBham/91/
 END:VEVENT
 BEGIN:VEVENT
 UID:tcs-20261211T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261211T130000Z
 DTEND:20261211T140000Z
 SUMMARY:Title to be announced (Yijun Yu (Open U and Huawei))
@@ -460,7 +460,7 @@ URL:https://researchseminars.org/talk/TheoryCSBham/92/
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261006T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261006T120000Z
 DTEND:20261006T130000Z
 SUMMARY:Modelling Spatio-Temporal Variation in Neglected Tropical Disease P
@@ -476,7 +476,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261027T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261027T130000Z
 DTEND:20261027T140000Z
 SUMMARY:Robust Experimental Design\, Diffusion\, and Games (Gavin Kerrigan 
@@ -491,7 +491,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261109T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261109T130000Z
 DTEND:20261109T140000Z
 SUMMARY:Dynamically Augmented CVaR for Markov Decision Processes (Eugene Fe
@@ -506,7 +506,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261117T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261117T130000Z
 DTEND:20261117T140000Z
 SUMMARY:Robust and Conservative Neural Simulation-based inference (Harita D
@@ -521,7 +521,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261124T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261124T130000Z
 DTEND:20261124T140000Z
 SUMMARY:Learning noisy cellular molecular dynamics with uncertainty-aware m
@@ -536,7 +536,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261201T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261201T130000Z
 DTEND:20261201T134500Z
 SUMMARY:Functional Data Analysis Beyond Curves: Methods and Applications to
@@ -551,7 +551,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261201T1345@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261201T134500Z
 DTEND:20261201T143000Z
 SUMMARY:Computation-aware Gaussian Process Inference: Calibration and Imple
@@ -566,7 +566,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261201T1500@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261201T150000Z
 DTEND:20261201T154500Z
 SUMMARY:Sharp Contraction Bounds for Kinetic MCMC Samplers in the Log-Conca
@@ -581,7 +581,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261201T1545@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261201T154500Z
 DTEND:20261201T163000Z
 SUMMARY:Data-informed Modelling for Sheep Scab Control (Emily Nixon (Univer
@@ -596,7 +596,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261208T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261208T130000Z
 DTEND:20261208T140000Z
 SUMMARY:Title to be announced (Jens Christian Claussen (University of Birmi
@@ -611,7 +611,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261215T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261215T130000Z
 DTEND:20261215T140000Z
 SUMMARY:Title to be announced (Shenggang Hu (University of Birmingham))
@@ -625,7 +625,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:iop-20261006T1930@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261006T183000Z
 DTEND:20261006T193000Z
 SUMMARY:Mysteries of matter: new experiments to unpick the nature of dark m
@@ -651,7 +651,7 @@ URL:https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-
 END:VEVENT
 BEGIN:VEVENT
 UID:iop-20261103T1930@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261103T193000Z
 DTEND:20261103T203000Z
 SUMMARY:The Invisible Scanners (Jim Grozier)
@@ -678,7 +678,7 @@ URL:https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-
 END:VEVENT
 BEGIN:VEVENT
 UID:iop-20261201T1930@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261201T193000Z
 DTEND:20261201T203000Z
 SUMMARY:Is it a star? Is it a planet? No\, it's a brown dwarf! (Dr Jenni Fr
@@ -703,7 +703,7 @@ URL:https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-
 END:VEVENT
 BEGIN:VEVENT
 UID:iop-20270202T1930@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20270202T193000Z
 DTEND:20270202T203000Z
 SUMMARY:Creating the hottest place in the universe: Extreme matter and the 
@@ -721,7 +721,7 @@ URL:https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-
 END:VEVENT
 BEGIN:VEVENT
 UID:iop-20270302T1930@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20270302T193000Z
 DTEND:20270302T203000Z
 SUMMARY:Seeing the invisible: Using light as a tool of discovery (Dr George
@@ -747,7 +747,7 @@ URL:https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-
 END:VEVENT
 BEGIN:VEVENT
 UID:iop-20270413T1930@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20270413T183000Z
 DTEND:20270413T193000Z
 SUMMARY:How to Film the Life of an Electron (Dr Tom Siday)
@@ -773,7 +773,7 @@ URL:https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-
 END:VEVENT
 BEGIN:VEVENT
 UID:iop-20270504T1930@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20270504T183000Z
 DTEND:20270504T193000Z
 SUMMARY:Neutron Detectors: No Charge? No Problem! (Dr Joseph O'Neill)
@@ -798,7 +798,7 @@ URL:https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-
 END:VEVENT
 BEGIN:VEVENT
 UID:cpa-20261022T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261022T120000Z
 DTEND:20261022T125000Z
 SUMMARY:Off-giant Criticality in the Mean-field Arboreal Gas (Tyler Helmuth
@@ -813,7 +813,7 @@ URL:https://seminars.mathpages.org/birmingham/combinatorics-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:cpa-20261112T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261112T130000Z
 DTEND:20261112T140000Z
 SUMMARY:The maximum edge density of hypergraphs without tight cycles (Jared
@@ -828,7 +828,7 @@ URL:https://seminars.mathpages.org/birmingham/combinatorics-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:cpa-20261119T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261119T130000Z
 DTEND:20261119T140000Z
 SUMMARY:Uses of AI to prove and refute some of my conjectures in spectral g
@@ -843,7 +843,7 @@ URL:https://seminars.mathpages.org/birmingham/combinatorics-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:epsinaug-20261104T1500@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261104T150000Z
 DTEND:20261104T160000Z
 SUMMARY:Energy\, entropy and randomness in evolutionary systems (Professor 
@@ -861,7 +861,7 @@ URL:https://www.birmingham.ac.uk/events/energy-entropy-and-randomness-in-ev
 END:VEVENT
 BEGIN:VEVENT
 UID:bzcl-20261104T1830@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261104T183000Z
 DTEND:20261104T203000Z
 SUMMARY:Benjamin Zephaniah Community Lecture (Afua Hirsch)
@@ -877,7 +877,7 @@ URL:https://www.birmingham.ac.uk/events/benjamin-zephaniah-community-lectur
 END:VEVENT
 BEGIN:VEVENT
 UID:brainhealth-20261106T1500@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261106T150000Z
 DTEND:20261106T160000Z
 SUMMARY:Are people still smarter than machines? (Professor Jay McClelland)
@@ -893,7 +893,7 @@ URL:https://www.birmingham.ac.uk/events/birmingham-lectures-in-human-brain-
 END:VEVENT
 BEGIN:VEVENT
 UID:lapworth-20261109T1730@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261109T173000Z
 DTEND:20261109T183000Z
 SUMMARY:Unlocking the Secrets of Vietnam’s Past Climate: Insights from St
@@ -911,7 +911,7 @@ URL:https://www.birmingham.ac.uk/events/lapworth-lecture-unlocking-the-secr
 END:VEVENT
 BEGIN:VEVENT
 UID:baggs-20261109T1800@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261109T180000Z
 DTEND:20261109T191500Z
 SUMMARY:The Baggs Memorial Happiness Lecture 2026 (Tim Harford)
@@ -927,7 +927,7 @@ URL:https://www.birmingham.ac.uk/events/the-baggs-memorial-happiness-lectur
 END:VEVENT
 BEGIN:VEVENT
 UID:baggs-20261110T1830@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261110T183000Z
 DTEND:20261110T201500Z
 SUMMARY:The Search for Happiness – In Conversation
@@ -942,7 +942,7 @@ URL:https://www.birmingham.ac.uk/events/the-baggs-memorial-happiness-lectur
 END:VEVENT
 BEGIN:VEVENT
 UID:caha-20261111T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261111T130000Z
 DTEND:20261111T143000Z
 SUMMARY:Portraits of Hybridity? Exploring elite identity in Roman Egypt thr
@@ -961,7 +961,7 @@ URL:https://www.birmingham.ac.uk/events/portraits-of-hybridity-exploring-el
 END:VEVENT
 BEGIN:VEVENT
 UID:caha-20261111T1300-2@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261111T130000Z
 DTEND:20261111T143000Z
 SUMMARY:Cancelled: Decreation and Iphigenia at Aulis: A Decolonial Inquiry 
@@ -978,7 +978,7 @@ URL:https://www.birmingham.ac.uk/events/decreation-and-iphigenia-at-aulis-a
 END:VEVENT
 BEGIN:VEVENT
 UID:caha-20261118T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261118T130000Z
 DTEND:20261118T143000Z
 SUMMARY:The ARTEMIS archaeological survey: results from year one (Maeve McH
@@ -996,7 +996,7 @@ URL:https://www.birmingham.ac.uk/events/out-of-time-archaeology-temporality
 END:VEVENT
 BEGIN:VEVENT
 UID:caha-20261202T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261202T130000Z
 DTEND:20261202T143000Z
 SUMMARY:Children of Athena: The armed forces of democratic Athens (David Pr
@@ -1015,7 +1015,7 @@ URL:https://www.birmingham.ac.uk/events/children-of-athena-the-armed-forces
 END:VEVENT
 BEGIN:VEVENT
 UID:histbook-20261111T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261111T130000Z
 DTEND:20261111T143000Z
 SUMMARY:Treaty Ground: Diplomacy and the Politics of Sovereignty\, from Roa
@@ -1034,7 +1034,7 @@ URL:https://www.birmingham.ac.uk/events/book-talk-by-charles-prior-treaty-g
 END:VEVENT
 BEGIN:VEVENT
 UID:histbook-20261125T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261125T130000Z
 DTEND:20261125T143000Z
 SUMMARY:Unfinished Book: Raphael Samuel and the Making of the English Unifo
@@ -1054,7 +1054,7 @@ URL:https://www.birmingham.ac.uk/events/research-talk-by-carolyn-steedman-u
 END:VEVENT
 BEGIN:VEVENT
 UID:mgmt-20261111T1400@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261111T140000Z
 DTEND:20261111T150000Z
 SUMMARY:Permanent versus temporary network orchestrators: Developing coordi
@@ -1074,7 +1074,7 @@ URL:https://www.birmingham.ac.uk/events/permanent-versus-temporary-network-
 END:VEVENT
 BEGIN:VEVENT
 UID:war-20261111T1730@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261111T173000Z
 DTEND:20261111T190000Z
 SUMMARY:War\, Peace\, and the Conferences of Mudanya and Lausanne\, 1922-23
@@ -1090,7 +1090,7 @@ URL:https://www.birmingham.ac.uk/events/war-peace-conferences-mudanya-lausa
 END:VEVENT
 BEGIN:VEVENT
 UID:war-20261118T1730@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261118T173000Z
 DTEND:20261118T190000Z
 SUMMARY:A Theory of War (Jim Storr)
@@ -1104,7 +1104,7 @@ URL:https://www.birmingham.ac.uk/events/a-theory-of-war
 END:VEVENT
 BEGIN:VEVENT
 UID:war-20261202T1730@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261202T173000Z
 DTEND:20261202T190000Z
 SUMMARY:Keeping the Troops Mentally Fit\, and Morale High: the Changing Rel
@@ -1122,7 +1122,7 @@ URL:https://www.birmingham.ac.uk/events/keeping-the-troops-mentally-fit-ens
 END:VEVENT
 BEGIN:VEVENT
 UID:emotions-20261112T1530@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261112T153000Z
 DTEND:20261112T163000Z
 SUMMARY:Code/Body: The Politics of Entrapment (Professor Azadeh Akbari)
@@ -1137,7 +1137,7 @@ URL:https://www.birmingham.ac.uk/events/codebody-the-politics-of-entrapment
 END:VEVENT
 BEGIN:VEVENT
 UID:lawannual-20261112T1830@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261112T183000Z
 DTEND:20261112T194500Z
 SUMMARY:Digital constitutionalism in action: the experience of the Colombia
@@ -1154,7 +1154,7 @@ URL:https://www.birmingham.ac.uk/events/birmingham-law-school-annual-lectur
 END:VEVENT
 BEGIN:VEVENT
 UID:pp-20261118T1230@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261118T123000Z
 DTEND:20261118T133000Z
 SUMMARY:The Timepix4 Beam Telescope (David Bacher (University of Oxford (GB
@@ -1178,7 +1178,7 @@ URL:https://indico.global/event/18930/
 END:VEVENT
 BEGIN:VEVENT
 UID:pp-20261202T1330@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261202T133000Z
 DTEND:20261202T143000Z
 SUMMARY:Weak Boson Scattering at the Large Hadron Collider\, Circa 2030 and
@@ -1203,7 +1203,7 @@ URL:https://indico.global/event/18932/
 END:VEVENT
 BEGIN:VEVENT
 UID:pp-20261209T1330@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261209T133000Z
 DTEND:20261209T143000Z
 SUMMARY:TRIDENT (Iwan Morton-Blake (Tsung-Dao Lee Institute / Shanghai Jiao
@@ -1218,7 +1218,7 @@ URL:https://indico.global/event/18933/
 END:VEVENT
 BEGIN:VEVENT
 UID:dasa-20261118T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261118T130000Z
 DTEND:20261118T143000Z
 SUMMARY:Gilded Time: Boom-bust subjectivities in informal gold mining econo
@@ -1236,7 +1236,7 @@ URL:https://www.birmingham.ac.uk/events/gilded-time-boom-bust-subjectivitie
 END:VEVENT
 BEGIN:VEVENT
 UID:dasa-20261202T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261202T130000Z
 DTEND:20261202T143000Z
 SUMMARY:Counternarratives of West African Visual Artists’ migration to Br
@@ -1254,7 +1254,7 @@ URL:https://www.birmingham.ac.uk/events/counternarratives-of-west-african-v
 END:VEVENT
 BEGIN:VEVENT
 UID:bbs-20261119T1730@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261119T173000Z
 DTEND:20261119T190000Z
 SUMMARY:Debt and Power in the Digital Age (Yanis Varoufakis)
@@ -1270,7 +1270,7 @@ URL:https://www.birmingham.ac.uk/events/debt-and-power-in-the-digital-age
 END:VEVENT
 BEGIN:VEVENT
 UID:chasm-20261124T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261124T130000Z
 DTEND:20261124T140000Z
 SUMMARY:CHASM research webinar: Across the threshold (Farhana Ghaffar (Univ
@@ -1288,7 +1288,7 @@ URL:https://www.birmingham.ac.uk/events/chasm-research-webinar-across-the-t
 END:VEVENT
 BEGIN:VEVENT
 UID:phiedu-20261125T1700@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261125T170000Z
 DTEND:20261125T183000Z
 SUMMARY:Analysis\, synthesis\, and why wisdom might not be for everyone (Ja
@@ -1304,8 +1304,26 @@ URL:https://www.birmingham.ac.uk/events/analysis-synthesis-and-why-wisdom-m
  ight-not-be-for-everyone
 END:VEVENT
 BEGIN:VEVENT
+UID:phiedu-20261129T1500@talks.birmingham.prototype
+DTSTAMP:20261206T102425Z
+DTSTART:20261129T150000Z
+DTEND:20261129T163000Z
+SUMMARY:Symphony Orchestra and String Orchestra (Ka Ya Lee (University of H
+ ong Kong))
+LOCATION:Bramall Music Building
+DESCRIPTION:Ka Ya Lee (University of Hong Kong)\nPhilosophy of Education Re
+ search Seminars\n\nEnjoy an afternoon of orchestral music performed by the
+  University Symphony Orchestra and String Orchestra.\n\nDetails: https://w
+ ww.birmingham.ac.uk/events/technological-relationships-who-bears-what-obli
+ gations
+CATEGORIES:Philosophy of Education Research Seminars
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/technological-relationships-who-bea
+ rs-what-obligations
+END:VEVENT
+BEGIN:VEVENT
 UID:phiedu-20270120T1700@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20270120T170000Z
 DTEND:20270120T183000Z
 SUMMARY:Institutional and individual virtues: meaningful distinction or fal
@@ -1322,7 +1340,7 @@ URL:https://www.birmingham.ac.uk/events/institutional-and-individual-virtue
 END:VEVENT
 BEGIN:VEVENT
 UID:phiedu-20270224T1700@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20270224T170000Z
 DTEND:20270224T183000Z
 SUMMARY:The putative quality of education: the privatisation of the desire 
@@ -1340,7 +1358,7 @@ URL:https://www.birmingham.ac.uk/events/the-putative-quality-of-education-t
 END:VEVENT
 BEGIN:VEVENT
 UID:phiedu-20270331T1700@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20270331T160000Z
 DTEND:20270331T173000Z
 SUMMARY:The art of covert no-saying: a new typology of educational resistan
@@ -1358,7 +1376,7 @@ URL:https://www.birmingham.ac.uk/events/the-art-of-covert-no-saying-a-new-t
 END:VEVENT
 BEGIN:VEVENT
 UID:phiedu-20270428T1700@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20270428T160000Z
 DTEND:20270428T173000Z
 SUMMARY:Encountering the strange\, confronting the difficult: philosophers 
@@ -1375,7 +1393,7 @@ URL:https://www.birmingham.ac.uk/events/encountering-the-strange-confrontin
 END:VEVENT
 BEGIN:VEVENT
 UID:lrn-20261127T1400@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261127T140000Z
 DTEND:20261127T150000Z
 SUMMARY:Key findings from Story Choices (Professor Julia Carroll)
@@ -1391,7 +1409,7 @@ URL:https://www.birmingham.ac.uk/events/key-findings-from-story-choices
 END:VEVENT
 BEGIN:VEVENT
 UID:iel-20261207T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261207T130000Z
 DTEND:20261207T140000Z
 SUMMARY:From Transposition to Transplantation of EU Directives: UK Regulati
@@ -1411,7 +1429,7 @@ URL:https://www.birmingham.ac.uk/events/from-transposition-to-transplantati
 END:VEVENT
 BEGIN:VEVENT
 UID:brihc-20261209T1300@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261209T130000Z
 DTEND:20261209T143000Z
 SUMMARY:Working with Photographs and Archives: An Interdisciplinary View (P
@@ -1429,7 +1447,7 @@ URL:https://www.birmingham.ac.uk/events/brihc-methodology-lecture-professor
 END:VEVENT
 BEGIN:VEVENT
 UID:chbh-20261211T1100@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261211T110000Z
 DTEND:20261211T120000Z
 SUMMARY:CHBH Seminar Series: Prof Michael Anderson - Adaptive Forgetting fo
@@ -1447,7 +1465,7 @@ URL:https://www.birmingham.ac.uk/events/chbh-seminar-series-prof-michael-an
 END:VEVENT
 BEGIN:VEVENT
 UID:bbty-20270113T1800@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20270113T180000Z
 DTEND:20270113T190000Z
 SUMMARY:Bringing Birmingham to You: How Microbes Changed My World (Professo
@@ -1473,7 +1491,7 @@ URL:https://www.birmingham.ac.uk/events/bringing-birmingham-to-you-how-micr
 END:VEVENT
 BEGIN:VEVENT
 UID:bbty-20270210T1800@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20270210T180000Z
 DTEND:20270210T190000Z
 SUMMARY:Bringing Birmingham to You: The Science of Healthy Ageing

@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:phiedu-20261125T1700@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20261125T170000Z
 DTEND:20261125T183000Z
 SUMMARY:Analysis\, synthesis\, and why wisdom might not be for everyone (Ja
@@ -26,8 +26,26 @@ URL:https://www.birmingham.ac.uk/events/analysis-synthesis-and-why-wisdom-m
  ight-not-be-for-everyone
 END:VEVENT
 BEGIN:VEVENT
+UID:phiedu-20261129T1500@talks.birmingham.prototype
+DTSTAMP:20261206T102425Z
+DTSTART:20261129T150000Z
+DTEND:20261129T163000Z
+SUMMARY:Symphony Orchestra and String Orchestra (Ka Ya Lee (University of H
+ ong Kong))
+LOCATION:Bramall Music Building
+DESCRIPTION:Ka Ya Lee (University of Hong Kong)\nPhilosophy of Education Re
+ search Seminars\n\nEnjoy an afternoon of orchestral music performed by the
+  University Symphony Orchestra and String Orchestra.\n\nDetails: https://w
+ ww.birmingham.ac.uk/events/technological-relationships-who-bears-what-obli
+ gations
+CATEGORIES:Philosophy of Education Research Seminars
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/technological-relationships-who-bea
+ rs-what-obligations
+END:VEVENT
+BEGIN:VEVENT
 UID:phiedu-20270120T1700@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20270120T170000Z
 DTEND:20270120T183000Z
 SUMMARY:Institutional and individual virtues: meaningful distinction or fal
@@ -44,7 +62,7 @@ URL:https://www.birmingham.ac.uk/events/institutional-and-individual-virtue
 END:VEVENT
 BEGIN:VEVENT
 UID:phiedu-20270224T1700@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20270224T170000Z
 DTEND:20270224T183000Z
 SUMMARY:The putative quality of education: the privatisation of the desire 
@@ -62,7 +80,7 @@ URL:https://www.birmingham.ac.uk/events/the-putative-quality-of-education-t
 END:VEVENT
 BEGIN:VEVENT
 UID:phiedu-20270331T1700@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20270331T160000Z
 DTEND:20270331T173000Z
 SUMMARY:The art of covert no-saying: a new typology of educational resistan
@@ -80,7 +98,7 @@ URL:https://www.birmingham.ac.uk/events/the-art-of-covert-no-saying-a-new-t
 END:VEVENT
 BEGIN:VEVENT
 UID:phiedu-20270428T1700@talks.birmingham.prototype
-DTSTAMP:20261205T104242Z
+DTSTAMP:20261206T102425Z
 DTSTART:20270428T160000Z
 DTEND:20270428T173000Z
 SUMMARY:Encountering the strange\, confronting the difficult: philosophers 

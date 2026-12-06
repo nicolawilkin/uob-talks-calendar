@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//University of Birmingham Talks//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Symphony Orchestra and String Orchestra
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:phiedu-20261129T1500@talks.birmingham.prototype
+DTSTAMP:20261206T102425Z
+DTSTART:20261129T150000Z
+DTEND:20261129T163000Z
+SUMMARY:Symphony Orchestra and String Orchestra (Ka Ya Lee (University of H
+ ong Kong))
+LOCATION:Bramall Music Building
+DESCRIPTION:Ka Ya Lee (University of Hong Kong)\nPhilosophy of Education Re
+ search Seminars\n\nEnjoy an afternoon of orchestral music performed by the
+  University Symphony Orchestra and String Orchestra.\n\nDetails: https://w
+ ww.birmingham.ac.uk/events/technological-relationships-who-bears-what-obli
+ gations
+CATEGORIES:Philosophy of Education Research Seminars
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/technological-relationships-who-bea
+ rs-what-obligations
+END:VEVENT
+END:VCALENDAR
