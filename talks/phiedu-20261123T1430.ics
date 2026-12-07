@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//University of Birmingham Talks//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:India Open Days 2026
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:phiedu-20261123T1430@talks.birmingham.prototype
+DTSTAMP:20261207T113417Z
+DTSTART:20261123T143000Z
+DTEND:20261123T170000Z
+SUMMARY:India Open Days 2026 (Alex Nikolaidis (University College London))
+LOCATION:
+DESCRIPTION:Alex Nikolaidis (University College London)\nPhilosophy of Educ
+ ation Research Seminars\n\nDiscover Birmingham at one of our India Open Da
+ ys. Your future starts here.\n\nDetails: https://www.birmingham.ac.uk/even
+ ts/institutional-and-individual-virtues-meaningful-distinction-or-false-di
+ chotomy
+CATEGORIES:Philosophy of Education Research Seminars
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/institutional-and-individual-virtue
+ s-meaningful-distinction-or-false-dichotomy
+END:VEVENT
+END:VCALENDAR
