@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:baggs-20261109T1800@talks.birmingham.prototype
-DTSTAMP:20261207T113417Z
+DTSTAMP:20261208T131413Z
 DTSTART:20261109T180000Z
 DTEND:20261109T191500Z
 SUMMARY:The Baggs Memorial Happiness Lecture 2026 (Tim Harford)
@@ -25,7 +25,7 @@ URL:https://www.birmingham.ac.uk/events/the-baggs-memorial-happiness-lectur
 END:VEVENT
 BEGIN:VEVENT
 UID:baggs-20261110T1830@talks.birmingham.prototype
-DTSTAMP:20261207T113417Z
+DTSTAMP:20261208T131413Z
 DTSTART:20261110T183000Z
 DTEND:20261110T201500Z
 SUMMARY:The Search for Happiness – In Conversation
@@ -33,6 +33,22 @@ LOCATION:The Exchange
 DESCRIPTION:Baggs Memorial Happiness Lecture\n\nHosted by Kathryn Stanczysz
  yn – UoB Alum\, BBC Presenter & Journalist\n\nDetails: https://www.birmi
  ngham.ac.uk/events/the-baggs-memorial-happiness-lecture-2026-copy-1
+CATEGORIES:Baggs Memorial Happiness Lecture
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/the-baggs-memorial-happiness-lectur
+ e-2026-copy-1
+END:VEVENT
+BEGIN:VEVENT
+UID:baggs-20261209T1615@talks.birmingham.prototype
+DTSTAMP:20261208T131413Z
+DTSTART:20261209T161500Z
+DTEND:20261209T170000Z
+SUMMARY:Studying Sport at Birmingham (4.15pm)
+LOCATION:Online
+DESCRIPTION:Baggs Memorial Happiness Lecture\n\nJoin us for an online talk 
+ to learn more about our undergraduate Sport courses.\n\nDetails: https://w
+ ww.birmingham.ac.uk/events/the-baggs-memorial-happiness-lecture-2026-copy-
+ 1
 CATEGORIES:Baggs Memorial Happiness Lecture
 STATUS:CONFIRMED
 URL:https://www.birmingham.ac.uk/events/the-baggs-memorial-happiness-lectur

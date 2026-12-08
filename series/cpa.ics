@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:cpa-20261022T1300@talks.birmingham.prototype
-DTSTAMP:20261207T113417Z
+DTSTAMP:20261208T131413Z
 DTSTART:20261022T120000Z
 DTEND:20261022T125000Z
 SUMMARY:Off-giant Criticality in the Mean-field Arboreal Gas (Tyler Helmuth
@@ -25,7 +25,7 @@ URL:https://seminars.mathpages.org/birmingham/combinatorics-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:cpa-20261112T1300@talks.birmingham.prototype
-DTSTAMP:20261207T113417Z
+DTSTAMP:20261208T131413Z
 DTSTART:20261112T130000Z
 DTEND:20261112T140000Z
 SUMMARY:The maximum edge density of hypergraphs without tight cycles (Jared
@@ -40,7 +40,7 @@ URL:https://seminars.mathpages.org/birmingham/combinatorics-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:cpa-20261119T1300@talks.birmingham.prototype
-DTSTAMP:20261207T113417Z
+DTSTAMP:20261208T131413Z
 DTSTART:20261119T130000Z
 DTEND:20261119T140000Z
 SUMMARY:Uses of AI to prove and refute some of my conjectures in spectral g
@@ -49,6 +49,21 @@ LOCATION:Watson Building\, Lecture Theatre C
 DESCRIPTION:Clive Elphick (University of Birmingham)\nCombinatorics\, Proba
  bility and Algorithms Seminar\n\nDetails: https://seminars.mathpages.org/b
  irmingham/combinatorics-seminars.html
+CATEGORIES:Combinatorics\, Probability and Algorithms Seminar
+STATUS:CONFIRMED
+URL:https://seminars.mathpages.org/birmingham/combinatorics-seminars.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cpa-20261210T1300@talks.birmingham.prototype
+DTSTAMP:20261208T131413Z
+DTSTART:20261210T130000Z
+DTEND:20261210T140000Z
+SUMMARY:Spanning tight components in 4-uniform hypergraphs (Francesco Di-Br
+ accio (London School of Economics))
+LOCATION:Watson Building\, Lecture Theatre B
+DESCRIPTION:Francesco Di-Braccio (London School of Economics)\nCombinatoric
+ s\, Probability and Algorithms Seminar\n\nDetails: https://seminars.mathpa
+ ges.org/birmingham/combinatorics-seminars.html
 CATEGORIES:Combinatorics\, Probability and Algorithms Seminar
 STATUS:CONFIRMED
 URL:https://seminars.mathpages.org/birmingham/combinatorics-seminars.html

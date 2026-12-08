@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T11:34:17Z",
+ "generated": "2026-12-08T13:14:13Z",
  "term": {
   "name": "Autumn term 2026",
   "start": "2026-09-21",
@@ -108,7 +108,7 @@
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
    "status": "ok",
    "error": "",
-   "termCount": 2,
+   "termCount": 1,
    "next": "2027-01-20T17:00:00"
   },
   {
@@ -225,10 +225,10 @@
    "entry": "feed",
    "feedType": "craven",
    "feedUrl": "https://seminars.mathpages.org/birmingham/applied-seminars.html",
-   "status": "ok",
+   "status": "quiet",
    "error": "",
    "termCount": 9,
-   "next": "2026-12-08T12:00:00"
+   "next": null
   },
   {
    "id": "cpa",
@@ -245,10 +245,10 @@
    "entry": "feed",
    "feedType": "craven",
    "feedUrl": "https://seminars.mathpages.org/birmingham/combinatorics-seminars.html",
-   "status": "quiet",
+   "status": "ok",
    "error": "",
-   "termCount": 3,
-   "next": null
+   "termCount": 4,
+   "next": "2026-12-10T13:00:00"
   },
   {
    "id": "sds",
@@ -268,7 +268,7 @@
    "status": "ok",
    "error": "",
    "termCount": 10,
-   "next": "2026-12-08T13:00:00"
+   "next": "2026-12-15T13:00:00"
   },
   {
    "id": "popmaths",
@@ -520,10 +520,10 @@
    "entry": "feed",
    "feedType": "uob",
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
-   "status": "ok",
+   "status": "quiet",
    "error": "",
    "termCount": 1,
-   "next": "2026-12-07T13:00:00"
+   "next": null
   },
   {
    "id": "rip",
@@ -795,10 +795,10 @@
    "entry": "feed",
    "feedType": "uob",
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
-   "status": "quiet",
+   "status": "ok",
    "error": "",
-   "termCount": 2,
-   "next": null
+   "termCount": 3,
+   "next": "2026-12-09T16:15:00"
   },
   {
    "id": "bzcl",
@@ -1701,23 +1701,6 @@
    "id": "tcs-20261120T1300"
   },
   {
-   "title": "India Open Days 2026",
-   "speaker": "Alex Nikolaidis",
-   "start": "2026-11-23T14:30:00",
-   "end": "2026-11-23T17:00:00",
-   "location": "",
-   "online": false,
-   "description": "Discover Birmingham at one of our India Open Days. Your future starts here.",
-   "url": "https://www.birmingham.ac.uk/events/institutional-and-individual-virtues-meaningful-distinction-or-false-dichotomy",
-   "cancelled": false,
-   "series": "phiedu",
-   "speaker_affiliation": "University College London",
-   "source_key": "https://www.birmingham.ac.uk/events/institutional-and-individual-virtues-meaningful-distinction-or-false-dichotomy#2026-11-23T14:30",
-   "startUtc": "2026-11-23T14:30:00Z",
-   "endUtc": "2026-11-23T17:00:00Z",
-   "id": "phiedu-20261123T1430"
-  },
-  {
    "title": "Learning noisy cellular molecular dynamics with uncertainty-aware machine learning",
    "speaker": "Mingtao Xia",
    "start": "2026-11-24T13:00:00",
@@ -2101,6 +2084,41 @@
    "id": "pp-20261209T1330"
   },
   {
+   "title": "Studying Sport at Birmingham (4.15pm)",
+   "speaker": "",
+   "start": "2026-12-09T16:15:00",
+   "end": "2026-12-09T17:00:00",
+   "location": "",
+   "online": true,
+   "description": "Join us for an online talk to learn more about our undergraduate Sport courses.",
+   "url": "https://www.birmingham.ac.uk/events/the-baggs-memorial-happiness-lecture-2026-copy-1",
+   "cancelled": false,
+   "series": "baggs",
+   "speaker_affiliation": "",
+   "source_key": "https://www.birmingham.ac.uk/events/the-baggs-memorial-happiness-lecture-2026-copy-1#2026-12-09T16:15",
+   "startUtc": "2026-12-09T16:15:00Z",
+   "endUtc": "2026-12-09T17:00:00Z",
+   "id": "baggs-20261209T1615"
+  },
+  {
+   "title": "Spanning tight components in 4-uniform hypergraphs",
+   "speaker": "Francesco Di-Braccio",
+   "start": "2026-12-10T13:00:00",
+   "end": "2026-12-10T14:00:00",
+   "location": "Watson Building, Lecture Theatre B",
+   "description": "",
+   "url": "https://seminars.mathpages.org/birmingham/combinatorics-seminars.html",
+   "source": "html-maths",
+   "online": false,
+   "cancelled": false,
+   "series": "cpa",
+   "speaker_affiliation": "London School of Economics",
+   "source_key": "https://seminars.mathpages.org/birmingham/combinatorics-seminars.html#2026-12-10T13:00",
+   "startUtc": "2026-12-10T13:00:00Z",
+   "endUtc": "2026-12-10T14:00:00Z",
+   "id": "cpa-20261210T1300"
+  },
+  {
    "title": "CHBH Seminar Series: Professor Michael Anderson - Adaptive Forgetting for Mental Health",
    "speaker": "",
    "start": "2026-12-11T11:00:00",
@@ -2205,13 +2223,13 @@
    "id": "iop-20270202T1930"
   },
   {
-   "title": "Bringing Birmingham to You: The Science of Healthy Ageing",
+   "title": "Bringing Birmingham to You: Everyday habits, extraordinary effects: the science of living well",
    "speaker": "",
    "start": "2027-02-10T18:00:00",
    "end": "2027-02-10T19:00:00",
    "location": "",
    "online": true,
-   "description": "This Bringing Birmingham to You event will explore the science of healthy ageing and how everyday habits can have a meaningful impact on our health over time.",
+   "description": "This Bringing Birmingham to You event will explore how much of our future health is determined by the choices we make today.",
    "url": "https://www.birmingham.ac.uk/events/bringing-birmingham-to-you-the-science-of-healthy-ageing",
    "cancelled": false,
    "series": "bbty",
