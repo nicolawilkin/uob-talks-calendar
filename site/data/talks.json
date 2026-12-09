@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T13:14:13Z",
+ "generated": "2026-12-09T14:52:51Z",
  "term": {
   "name": "Autumn term 2026",
   "start": "2026-09-21",
@@ -45,10 +45,10 @@
    "entry": "feed",
    "feedType": "uob",
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
-   "status": "quiet",
+   "status": "ok",
    "error": "",
    "termCount": 3,
-   "next": null
+   "next": "2027-01-21T18:00:00"
   },
   {
    "id": "war",
@@ -170,7 +170,7 @@
    "status": "ok",
    "error": "",
    "termCount": 9,
-   "next": "2026-12-11T13:00:00"
+   "next": "2026-12-11T11:00:00"
   },
   {
    "id": "pp",
@@ -186,10 +186,10 @@
    "entry": "feed",
    "feedType": "indico",
    "feedUrl": "https://indico.global/category/387/events.ics",
-   "status": "ok",
+   "status": "quiet",
    "error": "",
    "termCount": 3,
-   "next": "2026-12-09T13:30:00"
+   "next": null
   },
   {
    "id": "tp",
@@ -227,7 +227,7 @@
    "feedUrl": "https://seminars.mathpages.org/birmingham/applied-seminars.html",
    "status": "quiet",
    "error": "",
-   "termCount": 9,
+   "termCount": 7,
    "next": null
   },
   {
@@ -267,7 +267,7 @@
    "feedUrl": "https://seminars.mathpages.org/birmingham/sds-seminars.html",
    "status": "ok",
    "error": "",
-   "termCount": 10,
+   "termCount": 12,
    "next": "2026-12-15T13:00:00"
   },
   {
@@ -402,10 +402,10 @@
    "entry": "feed",
    "feedType": "uob",
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
-   "status": "quiet",
+   "status": "ok",
    "error": "",
    "termCount": 1,
-   "next": null
+   "next": "2027-01-13T15:30:00"
   },
   {
    "id": "mgmt",
@@ -736,10 +736,10 @@
    "entry": "feed",
    "feedType": "uob",
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
-   "status": "ok",
+   "status": "quiet",
    "error": "",
    "termCount": 1,
-   "next": "2026-12-09T13:00:00"
+   "next": null
   },
   {
    "id": "emotions",
@@ -795,10 +795,10 @@
    "entry": "feed",
    "feedType": "uob",
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
-   "status": "ok",
+   "status": "quiet",
    "error": "",
-   "termCount": 3,
-   "next": "2026-12-09T16:15:00"
+   "termCount": 2,
+   "next": null
   },
   {
    "id": "bzcl",
@@ -867,16 +867,16 @@
    "end": "2026-09-29T14:00:00",
    "location": "Arts, Room 250",
    "description": "",
-   "url": "https://seminars.mathpages.org/birmingham/applied-seminars.html",
+   "url": "https://seminars.mathpages.org/birmingham/sds-seminars.html",
    "source": "html-maths",
    "online": false,
    "cancelled": false,
-   "series": "am",
+   "series": "sds",
    "speaker_affiliation": "University of Warwick",
-   "source_key": "https://seminars.mathpages.org/birmingham/applied-seminars.html#2026-09-29T13:00",
+   "source_key": "https://seminars.mathpages.org/birmingham/sds-seminars.html#2026-09-29T13:00",
    "startUtc": "2026-09-29T12:00:00Z",
    "endUtc": "2026-09-29T13:00:00Z",
-   "id": "am-20260929T1300"
+   "id": "sds-20260929T1300"
   },
   {
    "title": "Non-reciprocal Robotic Metamaterials",
@@ -1134,16 +1134,16 @@
    "end": "2026-11-03T14:00:00",
    "location": "Arts, Room 250",
    "description": "",
-   "url": "https://seminars.mathpages.org/birmingham/applied-seminars.html",
+   "url": "https://seminars.mathpages.org/birmingham/sds-seminars.html",
    "source": "html-maths",
    "online": false,
    "cancelled": false,
-   "series": "am",
+   "series": "sds",
    "speaker_affiliation": "University of Birmingham",
-   "source_key": "https://seminars.mathpages.org/birmingham/applied-seminars.html#2026-11-03T13:00",
+   "source_key": "https://seminars.mathpages.org/birmingham/sds-seminars.html#2026-11-03T13:00",
    "startUtc": "2026-11-03T13:00:00Z",
    "endUtc": "2026-11-03T14:00:00Z",
-   "id": "am-20261103T1300"
+   "id": "sds-20261103T1300"
   },
   {
    "title": "The Invisible Scanners",
@@ -2084,23 +2084,6 @@
    "id": "pp-20261209T1330"
   },
   {
-   "title": "Studying Sport at Birmingham (4.15pm)",
-   "speaker": "",
-   "start": "2026-12-09T16:15:00",
-   "end": "2026-12-09T17:00:00",
-   "location": "",
-   "online": true,
-   "description": "Join us for an online talk to learn more about our undergraduate Sport courses.",
-   "url": "https://www.birmingham.ac.uk/events/the-baggs-memorial-happiness-lecture-2026-copy-1",
-   "cancelled": false,
-   "series": "baggs",
-   "speaker_affiliation": "",
-   "source_key": "https://www.birmingham.ac.uk/events/the-baggs-memorial-happiness-lecture-2026-copy-1#2026-12-09T16:15",
-   "startUtc": "2026-12-09T16:15:00Z",
-   "endUtc": "2026-12-09T17:00:00Z",
-   "id": "baggs-20261209T1615"
-  },
-  {
    "title": "Spanning tight components in 4-uniform hypergraphs",
    "speaker": "Francesco Di-Braccio",
    "start": "2026-12-10T13:00:00",
@@ -2117,6 +2100,23 @@
    "startUtc": "2026-12-10T13:00:00Z",
    "endUtc": "2026-12-10T14:00:00Z",
    "id": "cpa-20261210T1300"
+  },
+  {
+   "title": "Rust for Agentic AI in the Context of Safe Kernel Programming",
+   "speaker": "Yijun Yu",
+   "start": "2026-12-11T11:00:00",
+   "end": "2026-12-11T12:00:00",
+   "location": "ENG-229",
+   "online": true,
+   "description": "In the era of Agentic AI, its infrastructure benefits from recursive self-improvement, arguably accelerating the singularity for humanity. In this talk I will reflect on a bigger picture, and how it comes to Rust to play a pivotal role in the safe programming of the ever-accelerating kernels.",
+   "url": "https://researchseminars.org/talk/TheoryCSBham/92/",
+   "cancelled": false,
+   "series": "tcs",
+   "speaker_affiliation": "Open U and Huawei",
+   "source_key": "https://researchseminars.org/talk/TheoryCSBham/92/#2026-12-11T11:00",
+   "startUtc": "2026-12-11T11:00:00Z",
+   "endUtc": "2026-12-11T12:00:00Z",
+   "id": "tcs-20261211T1100"
   },
   {
    "title": "CHBH Seminar Series: Professor Michael Anderson - Adaptive Forgetting for Mental Health",
@@ -2137,23 +2137,6 @@
   },
   {
    "title": "Title to be announced",
-   "speaker": "Yijun Yu",
-   "start": "2026-12-11T13:00:00",
-   "end": "2026-12-11T14:00:00",
-   "location": "LG23, Computer Science",
-   "online": true,
-   "description": ": TBA",
-   "url": "https://researchseminars.org/talk/TheoryCSBham/92/",
-   "cancelled": false,
-   "series": "tcs",
-   "speaker_affiliation": "Open U and Huawei",
-   "source_key": "https://researchseminars.org/talk/TheoryCSBham/92/#2026-12-11T13:00",
-   "startUtc": "2026-12-11T13:00:00Z",
-   "endUtc": "2026-12-11T14:00:00Z",
-   "id": "tcs-20261211T1300"
-  },
-  {
-   "title": "Title to be announced",
    "speaker": "Shenggang Hu",
    "start": "2026-12-15T13:00:00",
    "end": "2026-12-15T14:00:00",
@@ -2171,13 +2154,30 @@
    "id": "sds-20261215T1300"
   },
   {
-   "title": "Bringing Birmingham to You: How Microbes Changed My World",
-   "speaker": "Professor Helen Onyeaka",
+   "title": "Chasm seminar: Promoting precarity or creating cushions?",
+   "speaker": "Michelle Maroto",
+   "start": "2027-01-13T15:30:00",
+   "end": "2027-01-13T16:30:00",
+   "location": "",
+   "online": true,
+   "description": "Canadians’ experiences with financialization and insecurity across the life course, led by Michelle Maroto, Professor of Sociology at the University of Alberta",
+   "url": "https://www.birmingham.ac.uk/events/chasm-seminar-promoting-precarity-or-creating-cushions",
+   "cancelled": false,
+   "series": "chasm",
+   "speaker_affiliation": "Professor of Sociology at the University of Alberta",
+   "source_key": "https://www.birmingham.ac.uk/events/chasm-seminar-promoting-precarity-or-creating-cushions#2027-01-13T15:30",
+   "startUtc": "2027-01-13T15:30:00Z",
+   "endUtc": "2027-01-13T16:30:00Z",
+   "id": "chasm-20270113T1530"
+  },
+  {
+   "title": "Bringing Birmingham to You: From Soil to Shelf - How Microbes Could Shape the Future of Food",
+   "speaker": "",
    "start": "2027-01-13T18:00:00",
    "end": "2027-01-13T19:00:00",
    "location": "",
    "online": true,
-   "description": "What role do microbes play in creating a more sustainable future? Microbes may be invisible to the naked eye, but their impact on our lives is enormous. Discover how these remarkable living systems are helping researchers tackle global challenges, from food security and public health to climate change and sustainability. Join Professor Helen Onyeaka for an inspiring journey through the world of microbiology, sustainability, and innovation. From food security and public health to climate action and the circular bioeconomy, discover how her internationally recognised research is helping to address some of the world's most pressing challenges and shape a more sustainable future. Don't miss…",
+   "description": "Invisible to the naked eye, microbes are tiny organisms that play a vital role in everything from the health of our soils to the food on our plates.",
    "url": "https://www.birmingham.ac.uk/events/bringing-birmingham-to-you-how-microbes-changed-my-world-a-journey-in-research-and-innovation",
    "cancelled": false,
    "series": "bbty",
@@ -2203,6 +2203,23 @@
    "startUtc": "2027-01-20T17:00:00Z",
    "endUtc": "2027-01-20T18:30:00Z",
    "id": "phiedu-20270120T1700"
+  },
+  {
+   "title": "Planning Your Legacy: Inheritance Tax, Wills and Charitable Giving",
+   "speaker": "Louise O’Brien",
+   "start": "2027-01-21T18:00:00",
+   "end": "2027-01-21T19:00:00",
+   "location": "",
+   "online": true,
+   "description": "Join our free webinar on wills, inheritance tax, pensions and legacy giving to help plan for the future and provide for the people and causes you care about.",
+   "url": "https://www.birmingham.ac.uk/events/portraits-of-hybridity-exploring-elite-identity-in-roman-egypt-through-the-fayum-mummy-portraits",
+   "cancelled": false,
+   "series": "caha",
+   "speaker_affiliation": "Birmingham",
+   "source_key": "https://www.birmingham.ac.uk/events/portraits-of-hybridity-exploring-elite-identity-in-roman-egypt-through-the-fayum-mummy-portraits#2027-01-21T18:00",
+   "startUtc": "2027-01-21T18:00:00Z",
+   "endUtc": "2027-01-21T19:00:00Z",
+   "id": "caha-20270121T1800"
   },
   {
    "title": "Creating the hottest place in the universe: Extreme matter and the quark-gluon plasma",

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//University of Birmingham Talks//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chasm seminar: Promoting precarity or creating cushions?
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:chasm-20270113T1530@talks.birmingham.prototype
+DTSTAMP:20261209T145251Z
+DTSTART:20270113T153000Z
+DTEND:20270113T163000Z
+SUMMARY:Chasm seminar: Promoting precarity or creating cushions? (Michelle 
+ Maroto (Professor of Sociology at the University of Alberta))
+LOCATION:Online
+DESCRIPTION:Michelle Maroto (Professor of Sociology at the University of Al
+ berta)\nCHASM Research Seminars\n\nCanadians’ experiences with financial
+ ization and insecurity across the life course\, led by Michelle Maroto\, P
+ rofessor of Sociology at the University of Alberta\n\nDetails: https://www
+ .birmingham.ac.uk/events/chasm-seminar-promoting-precarity-or-creating-cus
+ hions
+CATEGORIES:CHASM Research Seminars
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/chasm-seminar-promoting-precarity-o
+ r-creating-cushions
+END:VEVENT
+END:VCALENDAR
