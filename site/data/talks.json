@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T14:52:51Z",
+ "generated": "2026-12-10T16:53:23Z",
  "term": {
   "name": "Autumn term 2026",
   "start": "2026-09-21",
@@ -45,10 +45,10 @@
    "entry": "feed",
    "feedType": "uob",
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
-   "status": "ok",
+   "status": "quiet",
    "error": "",
    "termCount": 3,
-   "next": "2027-01-21T18:00:00"
+   "next": null
   },
   {
    "id": "war",
@@ -245,10 +245,10 @@
    "entry": "feed",
    "feedType": "craven",
    "feedUrl": "https://seminars.mathpages.org/birmingham/combinatorics-seminars.html",
-   "status": "ok",
+   "status": "quiet",
    "error": "",
    "termCount": 4,
-   "next": "2026-12-10T13:00:00"
+   "next": null
   },
   {
    "id": "sds",
@@ -2203,23 +2203,6 @@
    "startUtc": "2027-01-20T17:00:00Z",
    "endUtc": "2027-01-20T18:30:00Z",
    "id": "phiedu-20270120T1700"
-  },
-  {
-   "title": "Planning Your Legacy: Inheritance Tax, Wills and Charitable Giving",
-   "speaker": "Louise O’Brien",
-   "start": "2027-01-21T18:00:00",
-   "end": "2027-01-21T19:00:00",
-   "location": "",
-   "online": true,
-   "description": "Join our free webinar on wills, inheritance tax, pensions and legacy giving to help plan for the future and provide for the people and causes you care about.",
-   "url": "https://www.birmingham.ac.uk/events/portraits-of-hybridity-exploring-elite-identity-in-roman-egypt-through-the-fayum-mummy-portraits",
-   "cancelled": false,
-   "series": "caha",
-   "speaker_affiliation": "Birmingham",
-   "source_key": "https://www.birmingham.ac.uk/events/portraits-of-hybridity-exploring-elite-identity-in-roman-egypt-through-the-fayum-mummy-portraits#2027-01-21T18:00",
-   "startUtc": "2027-01-21T18:00:00Z",
-   "endUtc": "2027-01-21T19:00:00Z",
-   "id": "caha-20270121T1800"
   },
   {
    "title": "Creating the hottest place in the universe: Extreme matter and the quark-gluon plasma",
