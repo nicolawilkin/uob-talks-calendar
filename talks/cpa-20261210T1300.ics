@@ -9,15 +9,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:cpa-20261210T1300@talks.birmingham.prototype
-DTSTAMP:20261210T165323Z
+DTSTAMP:20261211T181201Z
 DTSTART:20261210T130000Z
 DTEND:20261210T140000Z
 SUMMARY:Spanning tight components in 4-uniform hypergraphs (Francesco Di-Br
- accio (London School of Economics))
+ accio)
 LOCATION:Watson Building\, Lecture Theatre B
-DESCRIPTION:Francesco Di-Braccio (London School of Economics)\nCombinatoric
- s\, Probability and Algorithms Seminar\n\nDetails: https://seminars.mathpa
- ges.org/birmingham/combinatorics-seminars.html
+DESCRIPTION:Francesco Di-Braccio\nCombinatorics\, Probability and Algorithm
+ s Seminar\n\nDetails: https://seminars.mathpages.org/birmingham/combinator
+ ics-seminars.html
 CATEGORIES:Combinatorics\, Probability and Algorithms Seminar
 STATUS:CONFIRMED
 URL:https://seminars.mathpages.org/birmingham/combinatorics-seminars.html

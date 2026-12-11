@@ -9,18 +9,18 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:tcs-20261211T1100@talks.birmingham.prototype
-DTSTAMP:20261210T165323Z
+DTSTAMP:20261211T181201Z
 DTSTART:20261211T110000Z
 DTEND:20261211T120000Z
 SUMMARY:Rust for Agentic AI in the Context of Safe Kernel Programming (Yiju
- n Yu (Open U and Huawei))
+ n Yu)
 LOCATION:ENG-229
-DESCRIPTION:Yijun Yu (Open U and Huawei)\nTheoretical Computer Science Semi
- nar\n\nIn the era of Agentic AI\, its infrastructure benefits from recursi
- ve self-improvement\, arguably accelerating the singularity for humanity. 
- In this talk I will reflect on a bigger picture\, and how it comes to Rust
-  to play a pivotal role in the safe programming of the ever-accelerating k
- ernels.\n\nDetails: https://researchseminars.org/talk/TheoryCSBham/92/
+DESCRIPTION:Yijun Yu\nTheoretical Computer Science Seminar\n\nIn the era of
+  Agentic AI\, its infrastructure benefits from recursive self-improvement\
+ , arguably accelerating the singularity for humanity. In this talk I will 
+ reflect on a bigger picture\, and how it comes to Rust to play a pivotal r
+ ole in the safe programming of the ever-accelerating kernels.\n\nDetails: 
+ https://researchseminars.org/talk/TheoryCSBham/92/
 CATEGORIES:Theoretical Computer Science Seminar
 STATUS:CONFIRMED
 URL:https://researchseminars.org/talk/TheoryCSBham/92/

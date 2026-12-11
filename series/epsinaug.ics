@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:epsinaug-20261104T1500@talks.birmingham.prototype
-DTSTAMP:20261210T165323Z
+DTSTAMP:20261211T181201Z
 DTSTART:20261104T150000Z
 DTEND:20261104T160000Z
 SUMMARY:Energy\, entropy and randomness in evolutionary systems (Professor 
@@ -24,5 +24,23 @@ CATEGORIES:EPS Inaugural Lecture Series
 STATUS:CONFIRMED
 URL:https://www.birmingham.ac.uk/events/energy-entropy-and-randomness-in-ev
  olutionary-systems-inaugural-lecture-by-professor-hong-duong
+END:VEVENT
+BEGIN:VEVENT
+UID:epsinaug-20270112T1715@talks.birmingham.prototype
+DTSTAMP:20261211T181201Z
+DTSTART:20270112T171500Z
+DTEND:20270112T181500Z
+SUMMARY:Reimagining Materials Engineering in the Age of Artificial Intellig
+ ence (Professor Hongbiao Dong)
+LOCATION:
+DESCRIPTION:Professor Hongbiao Dong\nEPS Inaugural Lecture Series\n\nPlease
+  join Professor Hongbiao Dong\, as he delivers his inaugural lecture "Reim
+ agining Materials Engineering in the Age of Artificial Intelligence".\n\nD
+ etails: https://www.birmingham.ac.uk/events/inaugural-lecture-of-professor
+ -hongbiao-dong
+CATEGORIES:EPS Inaugural Lecture Series
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/inaugural-lecture-of-professor-hong
+ biao-dong
 END:VEVENT
 END:VCALENDAR

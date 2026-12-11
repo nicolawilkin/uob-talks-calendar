@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//University of Birmingham Talks//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Reimagining Materials Engineering in the Age of Artificial Int
+ elligence
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:epsinaug-20270112T1715@talks.birmingham.prototype
+DTSTAMP:20261211T181201Z
+DTSTART:20270112T171500Z
+DTEND:20270112T181500Z
+SUMMARY:Reimagining Materials Engineering in the Age of Artificial Intellig
+ ence (Professor Hongbiao Dong)
+LOCATION:
+DESCRIPTION:Professor Hongbiao Dong\nEPS Inaugural Lecture Series\n\nPlease
+  join Professor Hongbiao Dong\, as he delivers his inaugural lecture "Reim
+ agining Materials Engineering in the Age of Artificial Intelligence".\n\nD
+ etails: https://www.birmingham.ac.uk/events/inaugural-lecture-of-professor
+ -hongbiao-dong
+CATEGORIES:EPS Inaugural Lecture Series
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/inaugural-lecture-of-professor-hong
+ biao-dong
+END:VEVENT
+END:VCALENDAR
