@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:bbty-20270113T1800@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20270113T180000Z
 DTEND:20270113T190000Z
 SUMMARY:Bringing Birmingham to You: From Soil to Shelf - How Microbes Could
@@ -27,7 +27,7 @@ URL:https://www.birmingham.ac.uk/events/bringing-birmingham-to-you-how-micr
 END:VEVENT
 BEGIN:VEVENT
 UID:bbty-20270210T1800@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20270210T180000Z
 DTEND:20270210T191500Z
 SUMMARY:Bringing Birmingham to You: Everyday habits\, extraordinary effects

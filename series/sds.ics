@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:sds-20260929T1300@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20260929T120000Z
 DTEND:20260929T130000Z
 SUMMARY:Imprecise Probabilistic Machine Learning: Being Precise about Impre
@@ -23,7 +23,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261006T1300@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20261006T120000Z
 DTEND:20261006T130000Z
 SUMMARY:Modelling Spatio-Temporal Variation in Neglected Tropical Disease P
@@ -38,7 +38,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261027T1300@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20261027T130000Z
 DTEND:20261027T140000Z
 SUMMARY:Robust Experimental Design\, Diffusion\, and Games (Gavin Kerrigan)
@@ -51,7 +51,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261103T1300@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20261103T130000Z
 DTEND:20261103T140000Z
 SUMMARY:Title to be announced (Sabina Sloman)
@@ -64,7 +64,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261109T1300@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20261109T130000Z
 DTEND:20261109T140000Z
 SUMMARY:Dynamically Augmented CVaR for Markov Decision Processes (Eugene Fe
@@ -78,7 +78,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261117T1300@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20261117T130000Z
 DTEND:20261117T140000Z
 SUMMARY:Robust and Conservative Neural Simulation-based inference (Harita D
@@ -92,7 +92,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261124T1300@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20261124T130000Z
 DTEND:20261124T140000Z
 SUMMARY:Learning noisy cellular molecular dynamics with uncertainty-aware m
@@ -106,7 +106,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261201T1300@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20261201T130000Z
 DTEND:20261201T134500Z
 SUMMARY:Functional Data Analysis Beyond Curves: Methods and Applications to
@@ -120,7 +120,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261201T1345@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20261201T134500Z
 DTEND:20261201T143000Z
 SUMMARY:Computation-aware Gaussian Process Inference: Calibration and Imple
@@ -134,7 +134,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261201T1500@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20261201T150000Z
 DTEND:20261201T154500Z
 SUMMARY:Sharp Contraction Bounds for Kinetic MCMC Samplers in the Log-Conca
@@ -148,7 +148,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261201T1545@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20261201T154500Z
 DTEND:20261201T163000Z
 SUMMARY:Data-informed Modelling for Sheep Scab Control (Emily Nixon)
@@ -161,7 +161,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261208T1300@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20261208T130000Z
 DTEND:20261208T140000Z
 SUMMARY:Title to be announced (Jens Christian Claussen)
@@ -174,7 +174,7 @@ URL:https://seminars.mathpages.org/birmingham/sds-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sds-20261215T1300@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20261215T130000Z
 DTEND:20261215T140000Z
 SUMMARY:Title to be announced (Shenggang Hu)

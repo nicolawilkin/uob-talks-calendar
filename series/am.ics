@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:am-20261006T1200@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20261006T110000Z
 DTEND:20261006T120000Z
 SUMMARY:Non-reciprocal Robotic Metamaterials (Jack Binysh)
@@ -22,7 +22,7 @@ URL:https://seminars.mathpages.org/birmingham/applied-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:am-20261020T1200@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20261020T110000Z
 DTEND:20261020T120000Z
 SUMMARY:Contact Transfer of Liquids Between Impermeable Rigid Surfaces (Geo
@@ -36,7 +36,7 @@ URL:https://seminars.mathpages.org/birmingham/applied-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:am-20261027T1100@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20261027T110000Z
 DTEND:20261027T120000Z
 SUMMARY:Modelling accumulation of antimicrobials in bacterial cells (Sandee
@@ -50,7 +50,7 @@ URL:https://seminars.mathpages.org/birmingham/applied-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:am-20261109T1300@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20261109T130000Z
 DTEND:20261109T140000Z
 SUMMARY:Title to be announced (Eugene Feinberg)
@@ -63,7 +63,7 @@ URL:https://seminars.mathpages.org/birmingham/applied-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:am-20261110T1100@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20261110T110000Z
 DTEND:20261110T120000Z
 SUMMARY:Chance and dance with cells’ power plants (Iain Johnston)
@@ -76,7 +76,7 @@ URL:https://seminars.mathpages.org/birmingham/applied-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:am-20261117T1200@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20261117T120000Z
 DTEND:20261117T130000Z
 SUMMARY:Lubricated viscous gravity currents (Hannah-May D'Ambrosio)
@@ -89,7 +89,7 @@ URL:https://seminars.mathpages.org/birmingham/applied-seminars.html
 END:VEVENT
 BEGIN:VEVENT
 UID:am-20261208T1200@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20261208T120000Z
 DTEND:20261208T130000Z
 SUMMARY:Title to be announced (Cara V. Neal)

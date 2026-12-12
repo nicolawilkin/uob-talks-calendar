@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//University of Birmingham Talks//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The application process- next steps and Q&A
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:phiedu-20261210T1715@talks.birmingham.prototype
+DTSTAMP:20261212T165501Z
+DTSTART:20261210T171500Z
+DTEND:20261210T180000Z
+SUMMARY:The application process- next steps and Q&A (Jason Cong Lin (Educat
+ ion\, University of Hong Kong))
+LOCATION:Online
+DESCRIPTION:Jason Cong Lin (Education\, University of Hong Kong)\nPhilosoph
+ y of Education Research Seminars\n\nLearn about the application process\, 
+ what happens next\, key timelines and requirements\, and get your question
+ s answered by our Admissions team.\n\nDetails: https://www.birmingham.ac.u
+ k/events/the-art-of-covert-no-saying-a-new-typology-of-educational-resista
+ nce
+CATEGORIES:Philosophy of Education Research Seminars
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/the-art-of-covert-no-saying-a-new-t
+ ypology-of-educational-resistance
+END:VEVENT
+END:VCALENDAR

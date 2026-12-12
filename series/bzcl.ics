@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:bzcl-20261104T1830@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20261104T183000Z
 DTEND:20261104T203000Z
 SUMMARY:Benjamin Zephaniah Community Lecture (Afua Hirsch)
@@ -19,6 +19,23 @@ DESCRIPTION:Afua Hirsch\nBenjamin Zephaniah Community Lecture\n\nUniversity
   of Birmingham’s 2026 Benjamin Zephaniah Lecture welcomes Afua Hirsch on
   4 November.\n\nDetails: https://www.birmingham.ac.uk/events/benjamin-zeph
  aniah-community-lecture-with-afua-hirsch
+CATEGORIES:Benjamin Zephaniah Community Lecture
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/benjamin-zephaniah-community-lectur
+ e-with-afua-hirsch
+END:VEVENT
+BEGIN:VEVENT
+UID:bzcl-20261128T1930@talks.birmingham.prototype
+DTSTAMP:20261212T165501Z
+DTSTART:20261128T193000Z
+DTEND:20261128T213000Z
+SUMMARY:Back to Black | University Jazz Orchestra (Sold Out)
+LOCATION:Bramall Music Building
+DESCRIPTION:Benjamin Zephaniah Community Lecture\n\nThe University Jazz Orc
+ hestra celebrates Amy Winehouse's iconic Back to Black album with a guest 
+ vocalist & new orchestrations by Olivia Murphy.\n\nDetails: https://www.bi
+ rmingham.ac.uk/events/benjamin-zephaniah-community-lecture-with-afua-hirsc
+ h
 CATEGORIES:Benjamin Zephaniah Community Lecture
 STATUS:CONFIRMED
 URL:https://www.birmingham.ac.uk/events/benjamin-zephaniah-community-lectur

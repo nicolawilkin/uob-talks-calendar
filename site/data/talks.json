@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T18:12:01Z",
+ "generated": "2026-12-12T16:55:01Z",
  "term": {
   "name": "Autumn term 2026",
   "start": "2026-09-21",
@@ -108,7 +108,7 @@
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
    "status": "ok",
    "error": "",
-   "termCount": 1,
+   "termCount": 2,
    "next": "2027-01-20T17:00:00"
   },
   {
@@ -816,7 +816,7 @@
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
    "status": "quiet",
    "error": "",
-   "termCount": 1,
+   "termCount": 2,
    "next": null
   },
   {
@@ -1822,6 +1822,23 @@
    "id": "lrn-20261127T1400"
   },
   {
+   "title": "Back to Black | University Jazz Orchestra (Sold Out)",
+   "speaker": "",
+   "start": "2026-11-28T19:30:00",
+   "end": "2026-11-28T21:30:00",
+   "location": "Bramall Music Building",
+   "online": false,
+   "description": "The University Jazz Orchestra celebrates Amy Winehouse's iconic Back to Black album with a guest vocalist & new orchestrations by Olivia Murphy.",
+   "url": "https://www.birmingham.ac.uk/events/benjamin-zephaniah-community-lecture-with-afua-hirsch",
+   "cancelled": false,
+   "series": "bzcl",
+   "speaker_affiliation": "",
+   "source_key": "https://www.birmingham.ac.uk/events/benjamin-zephaniah-community-lecture-with-afua-hirsch#2026-11-28T19:30",
+   "startUtc": "2026-11-28T19:30:00Z",
+   "endUtc": "2026-11-28T21:30:00Z",
+   "id": "bzcl-20261128T1930"
+  },
+  {
    "title": "Functional Data Analysis Beyond Curves: Methods and Applications to Brain Imaging",
    "speaker": "Haiyan Liu",
    "start": "2026-12-01T13:00:00",
@@ -2100,6 +2117,23 @@
    "startUtc": "2026-12-10T13:00:00Z",
    "endUtc": "2026-12-10T14:00:00Z",
    "id": "cpa-20261210T1300"
+  },
+  {
+   "title": "The application process- next steps and Q&A",
+   "speaker": "Jason Cong Lin",
+   "start": "2026-12-10T17:15:00",
+   "end": "2026-12-10T18:00:00",
+   "location": "",
+   "online": true,
+   "description": "Learn about the application process, what happens next, key timelines and requirements, and get your questions answered by our Admissions team.",
+   "url": "https://www.birmingham.ac.uk/events/the-art-of-covert-no-saying-a-new-typology-of-educational-resistance",
+   "cancelled": false,
+   "series": "phiedu",
+   "speaker_affiliation": "Education, University of Hong Kong",
+   "source_key": "https://www.birmingham.ac.uk/events/the-art-of-covert-no-saying-a-new-typology-of-educational-resistance#2026-12-10T17:15",
+   "startUtc": "2026-12-10T17:15:00Z",
+   "endUtc": "2026-12-10T18:00:00Z",
+   "id": "phiedu-20261210T1715"
   },
   {
    "title": "Rust for Agentic AI in the Context of Safe Kernel Programming",

@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:phiedu-20261125T1700@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20261125T170000Z
 DTEND:20261125T183000Z
 SUMMARY:Analysis\, synthesis\, and why wisdom might not be for everyone (Ja
@@ -26,8 +26,27 @@ URL:https://www.birmingham.ac.uk/events/analysis-synthesis-and-why-wisdom-m
  ight-not-be-for-everyone
 END:VEVENT
 BEGIN:VEVENT
+UID:phiedu-20261210T1715@talks.birmingham.prototype
+DTSTAMP:20261212T165501Z
+DTSTART:20261210T171500Z
+DTEND:20261210T180000Z
+SUMMARY:The application process- next steps and Q&A (Jason Cong Lin (Educat
+ ion\, University of Hong Kong))
+LOCATION:Online
+DESCRIPTION:Jason Cong Lin (Education\, University of Hong Kong)\nPhilosoph
+ y of Education Research Seminars\n\nLearn about the application process\, 
+ what happens next\, key timelines and requirements\, and get your question
+ s answered by our Admissions team.\n\nDetails: https://www.birmingham.ac.u
+ k/events/the-art-of-covert-no-saying-a-new-typology-of-educational-resista
+ nce
+CATEGORIES:Philosophy of Education Research Seminars
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/the-art-of-covert-no-saying-a-new-t
+ ypology-of-educational-resistance
+END:VEVENT
+BEGIN:VEVENT
 UID:phiedu-20270120T1700@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20270120T170000Z
 DTEND:20270120T183000Z
 SUMMARY:Institutional and individual virtues: meaningful distinction or fal
@@ -44,7 +63,7 @@ URL:https://www.birmingham.ac.uk/events/institutional-and-individual-virtue
 END:VEVENT
 BEGIN:VEVENT
 UID:phiedu-20270224T1700@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20270224T170000Z
 DTEND:20270224T183000Z
 SUMMARY:The putative quality of education: the privatisation of the desire 
@@ -62,7 +81,7 @@ URL:https://www.birmingham.ac.uk/events/the-putative-quality-of-education-t
 END:VEVENT
 BEGIN:VEVENT
 UID:phiedu-20270331T1700@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20270331T160000Z
 DTEND:20270331T173000Z
 SUMMARY:The art of covert no-saying: a new typology of educational resistan
@@ -80,7 +99,7 @@ URL:https://www.birmingham.ac.uk/events/the-art-of-covert-no-saying-a-new-t
 END:VEVENT
 BEGIN:VEVENT
 UID:phiedu-20270428T1700@talks.birmingham.prototype
-DTSTAMP:20261211T181201Z
+DTSTAMP:20261212T165501Z
 DTSTART:20270428T160000Z
 DTEND:20270428T173000Z
 SUMMARY:Encountering the strange\, confronting the difficult: philosophers 
