@@ -3,17 +3,19 @@ VERSION:2.0
 PRODID:-//University of Birmingham Talks//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Title to be announced
+X-WR-CALNAME:Evolutionary dynamics in finite populations: Stochastic proces
+ ses and replicator equations
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:sds-20261208T1300@talks.birmingham.prototype
-DTSTAMP:20261213T155931Z
+DTSTAMP:20261214T172707Z
 DTSTART:20261208T130000Z
 DTEND:20261208T140000Z
-SUMMARY:Title to be announced (Jens Christian Claussen (University of Birmi
- ngham))
+SUMMARY:Evolutionary dynamics in finite populations: Stochastic processes a
+ nd replicator equations (Jens Christian Claussen (University of Birmingham
+ ))
 LOCATION:Arts\, Lecture Room 6
 DESCRIPTION:Jens Christian Claussen (University of Birmingham)\nStatistics 
  and Data Science Seminar\n\nDetails: https://seminars.mathpages.org/birmin

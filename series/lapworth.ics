@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:lapworth-20261109T1730@talks.birmingham.prototype
-DTSTAMP:20261213T155931Z
+DTSTAMP:20261214T172707Z
 DTSTART:20261109T173000Z
 DTEND:20261109T183000Z
 SUMMARY:Unlocking the Secrets of Vietnam’s Past Climate: Insights from St
@@ -24,5 +24,24 @@ CATEGORIES:Lapworth Lectures
 STATUS:CONFIRMED
 URL:https://www.birmingham.ac.uk/events/lapworth-lecture-unlocking-the-secr
  ets-of-vietnams-past-climate-insights-from-stalagmites
+END:VEVENT
+BEGIN:VEVENT
+UID:lapworth-20270118T1730@talks.birmingham.prototype
+DTSTAMP:20261214T172707Z
+DTSTART:20270118T173000Z
+DTEND:20270118T183000Z
+SUMMARY:Raising the dead: Exploring the development of mortuary activity in
+  the Early Minoan period of Crete (Isabella deVito-Brown)
+LOCATION:Aston Webb Dome & Semi-Circle
+DESCRIPTION:Isabella deVito-Brown\nLapworth Lectures\n\nLapworth Lecture by
+  Isabella deVito-Brown. Raising the dead: Exploring the development of mor
+ tuary activity in the Early Minoan period of Crete.\n\nDetails: https://ww
+ w.birmingham.ac.uk/events/lapworth-lecture-raising-the-dead-exploring-the-
+ development-of-mortuary-activity-in-the-early-minoan-period-of-crete
+CATEGORIES:Lapworth Lectures
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/lapworth-lecture-raising-the-dead-e
+ xploring-the-development-of-mortuary-activity-in-the-early-minoan-period-o
+ f-crete
 END:VEVENT
 END:VCALENDAR

@@ -3,16 +3,18 @@ VERSION:2.0
 PRODID:-//University of Birmingham Talks//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Title to be announced
+X-WR-CALNAME:Privacy from robustness - posterior sampling and MCMC under Hu
+ ber contamination
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:sds-20261215T1300@talks.birmingham.prototype
-DTSTAMP:20261213T155931Z
+DTSTAMP:20261214T172707Z
 DTSTART:20261215T130000Z
 DTEND:20261215T140000Z
-SUMMARY:Title to be announced (Shenggang Hu (University of Birmingham))
+SUMMARY:Privacy from robustness - posterior sampling and MCMC under Huber c
+ ontamination (Shenggang Hu (University of Birmingham))
 LOCATION:Watson Building\, Lecture Theatre B
 DESCRIPTION:Shenggang Hu (University of Birmingham)\nStatistics and Data Sc
  ience Seminar\n\nDetails: https://seminars.mathpages.org/birmingham/sds-se

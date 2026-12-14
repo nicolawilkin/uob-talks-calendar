@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T15:59:31Z",
+ "generated": "2026-12-14T17:27:07Z",
  "term": {
   "name": "Autumn term 2026",
   "start": "2026-09-21",
@@ -86,10 +86,10 @@
    "entry": "feed",
    "feedType": "uob",
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
-   "status": "quiet",
+   "status": "ok",
    "error": "",
    "termCount": 1,
-   "next": null
+   "next": "2027-01-18T17:30:00"
   },
   {
    "id": "phiedu",
@@ -247,7 +247,7 @@
    "feedUrl": "https://seminars.mathpages.org/birmingham/combinatorics-seminars.html",
    "status": "quiet",
    "error": "",
-   "termCount": 4,
+   "termCount": 5,
    "next": null
   },
   {
@@ -1980,6 +1980,24 @@
    "id": "war-20261202T1730"
   },
   {
+   "title": "On 2-factors of Hamiltonian graphs",
+   "speaker": "Bertille Granet",
+   "start": "2026-12-03T13:00:00",
+   "end": "2026-12-03T14:00:00",
+   "location": "Watson Building, Lecture Theatre B",
+   "description": "",
+   "url": "https://seminars.mathpages.org/birmingham/combinatorics-seminars.html",
+   "source": "html-maths",
+   "online": false,
+   "cancelled": false,
+   "series": "cpa",
+   "speaker_affiliation": "University of Warwick",
+   "source_key": "https://seminars.mathpages.org/birmingham/combinatorics-seminars.html#2026-12-03T13:00",
+   "startUtc": "2026-12-03T13:00:00Z",
+   "endUtc": "2026-12-03T14:00:00Z",
+   "id": "cpa-20261203T1300"
+  },
+  {
    "title": "Algebraically free Markov chains",
    "speaker": "Paolo Perrone",
    "start": "2026-12-04T13:00:00",
@@ -2032,7 +2050,7 @@
    "id": "am-20261208T1200"
   },
   {
-   "title": "Title to be announced",
+   "title": "Evolutionary dynamics in finite populations: Stochastic processes and replicator equations",
    "speaker": "Jens Christian Claussen",
    "start": "2026-12-08T13:00:00",
    "end": "2026-12-08T14:00:00",
@@ -2136,7 +2154,7 @@
    "id": "chbh-20261211T1100"
   },
   {
-   "title": "Title to be announced",
+   "title": "Privacy from robustness - posterior sampling and MCMC under Huber contamination",
    "speaker": "Shenggang Hu",
    "start": "2026-12-15T13:00:00",
    "end": "2026-12-15T14:00:00",
@@ -2203,6 +2221,23 @@
    "startUtc": "2027-01-13T18:00:00Z",
    "endUtc": "2027-01-13T19:00:00Z",
    "id": "bbty-20270113T1800"
+  },
+  {
+   "title": "Raising the dead: Exploring the development of mortuary activity in the Early Minoan period of Crete",
+   "speaker": "Isabella deVito-Brown",
+   "start": "2027-01-18T17:30:00",
+   "end": "2027-01-18T18:30:00",
+   "location": "Aston Webb Dome & Semi-Circle",
+   "online": true,
+   "description": "Lapworth Lecture by Isabella deVito-Brown. Raising the dead: Exploring the development of mortuary activity in the Early Minoan period of Crete.",
+   "url": "https://www.birmingham.ac.uk/events/lapworth-lecture-raising-the-dead-exploring-the-development-of-mortuary-activity-in-the-early-minoan-period-of-crete",
+   "cancelled": false,
+   "series": "lapworth",
+   "speaker_affiliation": "",
+   "source_key": "https://www.birmingham.ac.uk/events/lapworth-lecture-raising-the-dead-exploring-the-development-of-mortuary-activity-in-the-early-minoan-period-of-crete#2027-01-18T17:30",
+   "startUtc": "2027-01-18T17:30:00Z",
+   "endUtc": "2027-01-18T18:30:00Z",
+   "id": "lapworth-20270118T1730"
   },
   {
    "title": "Institutional and individual virtues: meaningful distinction or false dichotomy?",
