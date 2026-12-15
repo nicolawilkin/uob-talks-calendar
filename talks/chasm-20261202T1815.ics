@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//University of Birmingham Talks//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:University Carol Service
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:chasm-20261202T1815@talks.birmingham.prototype
+DTSTAMP:20261215T214243Z
+DTSTART:20261202T181500Z
+DTEND:20261202T194500Z
+SUMMARY:University Carol Service
+LOCATION:Aston Webb Great Hall
+DESCRIPTION:CHASM Research Seminars\n\nThe University Carol Service returns
+  for an evening of seasonal music from University Upper Voices and reading
+ s from the Multifaith Chaplaincy team.\n\nDetails: https://www.birmingham.
+ ac.uk/events/chasm-research-webinar-across-the-threshold
+CATEGORIES:CHASM Research Seminars
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/chasm-research-webinar-across-the-t
+ hreshold
+END:VEVENT
+END:VCALENDAR

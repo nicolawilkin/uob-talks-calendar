@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//University of Birmingham Talks//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Heritage Tours at The Exchange: April
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:phiedu-20270403T1100@talks.birmingham.prototype
+DTSTAMP:20261215T214243Z
+DTSTART:20270403T100000Z
+DTEND:20270403T130000Z
+SUMMARY:Heritage Tours at The Exchange: April (Gerry Dunne (Marino Institut
+ e of Education\, Dublin))
+LOCATION:The Exchange
+DESCRIPTION:Gerry Dunne (Marino Institute of Education\, Dublin)\nPhilosoph
+ y of Education Research Seminars\n\nJoin our friendly guides on a heritage
+  tour of The Exchange and discover the rich history and fascinating storie
+ s behind its walls.\n\nDetails: https://www.birmingham.ac.uk/events/what-d
+ oes-thinking-critically-actually-mean-2
+CATEGORIES:Philosophy of Education Research Seminars
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/what-does-thinking-critically-actua
+ lly-mean-2
+END:VEVENT
+END:VCALENDAR

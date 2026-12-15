@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:chasm-20261124T1300@talks.birmingham.prototype
-DTSTAMP:20261214T172707Z
+DTSTAMP:20261215T214243Z
 DTSTART:20261124T130000Z
 DTEND:20261124T140000Z
 SUMMARY:CHASM research webinar: Across the threshold (Farhana Ghaffar (Univ
@@ -26,8 +26,24 @@ URL:https://www.birmingham.ac.uk/events/chasm-research-webinar-across-the-t
  hreshold
 END:VEVENT
 BEGIN:VEVENT
+UID:chasm-20261202T1815@talks.birmingham.prototype
+DTSTAMP:20261215T214243Z
+DTSTART:20261202T181500Z
+DTEND:20261202T194500Z
+SUMMARY:University Carol Service
+LOCATION:Aston Webb Great Hall
+DESCRIPTION:CHASM Research Seminars\n\nThe University Carol Service returns
+  for an evening of seasonal music from University Upper Voices and reading
+ s from the Multifaith Chaplaincy team.\n\nDetails: https://www.birmingham.
+ ac.uk/events/chasm-research-webinar-across-the-threshold
+CATEGORIES:CHASM Research Seminars
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/chasm-research-webinar-across-the-t
+ hreshold
+END:VEVENT
+BEGIN:VEVENT
 UID:chasm-20270113T1530@talks.birmingham.prototype
-DTSTAMP:20261214T172707Z
+DTSTAMP:20261215T214243Z
 DTSTART:20270113T153000Z
 DTEND:20270113T163000Z
 SUMMARY:Chasm seminar: Promoting precarity or creating cushions? (Michelle 
