@@ -9,14 +9,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:cpa-20261203T1300@talks.birmingham.prototype
-DTSTAMP:20261215T214243Z
+DTSTAMP:20261216T132854Z
 DTSTART:20261203T130000Z
 DTEND:20261203T140000Z
-SUMMARY:On 2-factors of Hamiltonian graphs (Bertille Granet)
+SUMMARY:On 2-factors of Hamiltonian graphs (Bertille Granet (University of 
+ Warwick))
 LOCATION:Watson Building\, Lecture Theatre B
-DESCRIPTION:Bertille Granet\nCombinatorics\, Probability and Algorithms Sem
- inar\n\nDetails: https://seminars.mathpages.org/birmingham/combinatorics-s
- eminars.html
+DESCRIPTION:Bertille Granet (University of Warwick)\nCombinatorics\, Probab
+ ility and Algorithms Seminar\n\nDetails: https://seminars.mathpages.org/bi
+ rmingham/combinatorics-seminars.html
 CATEGORIES:Combinatorics\, Probability and Algorithms Seminar
 STATUS:CONFIRMED
 URL:https://seminars.mathpages.org/birmingham/combinatorics-seminars.html
