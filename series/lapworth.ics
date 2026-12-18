@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:lapworth-20261109T1730@talks.birmingham.prototype
-DTSTAMP:20261217T082753Z
+DTSTAMP:20261218T081659Z
 DTSTART:20261109T173000Z
 DTEND:20261109T183000Z
 SUMMARY:Unlocking the Secrets of Vietnam’s Past Climate: Insights from St
@@ -27,7 +27,7 @@ URL:https://www.birmingham.ac.uk/events/lapworth-lecture-unlocking-the-secr
 END:VEVENT
 BEGIN:VEVENT
 UID:lapworth-20270118T1730@talks.birmingham.prototype
-DTSTAMP:20261217T082753Z
+DTSTAMP:20261218T081659Z
 DTSTART:20270118T173000Z
 DTEND:20270118T183000Z
 SUMMARY:Raising the dead: Exploring the development of mortuary activity in

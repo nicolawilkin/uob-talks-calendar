@@ -9,13 +9,13 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:tp-20261112T1315@talks.birmingham.prototype
-DTSTAMP:20261217T082753Z
+DTSTAMP:20261218T081659Z
 DTSTART:20261112T131500Z
 DTEND:20261112T143000Z
-SUMMARY:Magnetic monopoles (Paul Sutcliffe (Durham))
+SUMMARY:Magnetic monopoles (Paul Sutcliffe)
 LOCATION:Theory Library\, 4th floor\, Physics East
-DESCRIPTION:Paul Sutcliffe (Durham)\nTheoretical Physics Seminars\n\nDetail
- s: https://more.bham.ac.uk/theoretical-physics/talks/
+DESCRIPTION:Paul Sutcliffe\nTheoretical Physics Seminars\n\nDetails: https:
+ //more.bham.ac.uk/theoretical-physics/talks/
 CATEGORIES:Theoretical Physics Seminars
 STATUS:CONFIRMED
 URL:https://more.bham.ac.uk/theoretical-physics/talks/

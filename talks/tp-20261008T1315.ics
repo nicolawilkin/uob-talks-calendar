@@ -9,14 +9,14 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:tp-20261008T1315@talks.birmingham.prototype
-DTSTAMP:20261217T082753Z
+DTSTAMP:20261218T081659Z
 DTSTART:20261008T121500Z
 DTEND:20261008T133000Z
 SUMMARY:Spin-orbit physics in two-dimensional semiconductors (Igor Rozhansk
- iy (Manchester))
+ iy)
 LOCATION:Theory Library\, 4th floor\, Physics East
-DESCRIPTION:Igor Rozhanskiy (Manchester)\nTheoretical Physics Seminars\n\nD
- etails: https://more.bham.ac.uk/theoretical-physics/talks/
+DESCRIPTION:Igor Rozhanskiy\nTheoretical Physics Seminars\n\nDetails: https
+ ://more.bham.ac.uk/theoretical-physics/talks/
 CATEGORIES:Theoretical Physics Seminars
 STATUS:CONFIRMED
 URL:https://more.bham.ac.uk/theoretical-physics/talks/
