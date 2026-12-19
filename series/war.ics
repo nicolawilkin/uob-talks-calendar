@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:war-20261111T1730@talks.birmingham.prototype
-DTSTAMP:20261218T081659Z
+DTSTAMP:20261219T075536Z
 DTSTART:20261111T173000Z
 DTEND:20261111T190000Z
 SUMMARY:War\, Peace\, and the Conferences of Mudanya and Lausanne\, 1922-23
@@ -25,7 +25,7 @@ URL:https://www.birmingham.ac.uk/events/war-peace-conferences-mudanya-lausa
 END:VEVENT
 BEGIN:VEVENT
 UID:war-20261118T1730@talks.birmingham.prototype
-DTSTAMP:20261218T081659Z
+DTSTAMP:20261219T075536Z
 DTSTART:20261118T173000Z
 DTEND:20261118T190000Z
 SUMMARY:A Theory of War (Jim Storr)
@@ -39,7 +39,7 @@ URL:https://www.birmingham.ac.uk/events/a-theory-of-war
 END:VEVENT
 BEGIN:VEVENT
 UID:war-20261202T1730@talks.birmingham.prototype
-DTSTAMP:20261218T081659Z
+DTSTAMP:20261219T075536Z
 DTSTART:20261202T173000Z
 DTEND:20261202T190000Z
 SUMMARY:Keeping the Troops Mentally Fit\, and Morale High: the Changing Rel
@@ -54,5 +54,83 @@ CATEGORIES:War Studies Seminar
 STATUS:CONFIRMED
 URL:https://www.birmingham.ac.uk/events/keeping-the-troops-mentally-fit-ens
  a-in-italy-1943-46
+END:VEVENT
+BEGIN:VEVENT
+UID:war-20270127T1730@talks.birmingham.prototype
+DTSTAMP:20261219T075536Z
+DTSTART:20270127T173000Z
+DTEND:20270127T190000Z
+SUMMARY:War Studies seminar - Week 2\, Spring term 2027
+LOCATION:Arts Building
+DESCRIPTION:War Studies Seminar\n\nAshlee Godwin\, “Reflections on UK nat
+ ional security in a volatile age: a personal perspective”\n\nDetails: ht
+ tps://www.birmingham.ac.uk/events/war-studies-seminars
+CATEGORIES:War Studies Seminar
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/war-studies-seminars
+END:VEVENT
+BEGIN:VEVENT
+UID:war-20270203T1730@talks.birmingham.prototype
+DTSTAMP:20261219T075536Z
+DTSTART:20270203T173000Z
+DTEND:20270203T190000Z
+SUMMARY:War Studies seminar - Week 3\, Spring term 2027
+LOCATION:Arts Building
+DESCRIPTION:War Studies Seminar\n\nBob Watt\, “In Defence of Historical M
+ inutiae: The Significance of the Victorio Campaign 1879-1881 and the ‘Bi
+ g’ Historic Questions”\n\nDetails: https://www.birmingham.ac.uk/events
+ /war-studies-seminar-week-2-spring-term-2027-copy
+CATEGORIES:War Studies Seminar
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/war-studies-seminar-week-2-spring-t
+ erm-2027-copy
+END:VEVENT
+BEGIN:VEVENT
+UID:war-20270210T1730@talks.birmingham.prototype
+DTSTAMP:20261219T075536Z
+DTSTART:20270210T173000Z
+DTEND:20270210T190000Z
+SUMMARY:War Studies seminar - Week 4\, Spring term 2027
+LOCATION:Arts Building
+DESCRIPTION:War Studies Seminar\n\nNicholas Morton\, “The Military Histor
+ y of the Crusader States Examined as a Struggle Between Nomadic and Agricu
+ ltural Societies."\n\nDetails: https://www.birmingham.ac.uk/events/war-stu
+ dies-seminar-week-2-spring-term-2027-copy-1
+CATEGORIES:War Studies Seminar
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/war-studies-seminar-week-2-spring-t
+ erm-2027-copy-1
+END:VEVENT
+BEGIN:VEVENT
+UID:war-20270303T1730@talks.birmingham.prototype
+DTSTAMP:20261219T075536Z
+DTSTART:20270303T173000Z
+DTEND:20270303T190000Z
+SUMMARY:War Studies seminar - Week 7\, Spring term 2027
+LOCATION:Arts Building
+DESCRIPTION:War Studies Seminar\n\nAdam Dighton\, “The Development of Mil
+ itary History in Britain: Writing and Studying War\, 1815–1914”\n\nDet
+ ails: https://www.birmingham.ac.uk/events/war-studies-seminar-week-4-sprin
+ g-term-2027-copy
+CATEGORIES:War Studies Seminar
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/war-studies-seminar-week-4-spring-t
+ erm-2027-copy
+END:VEVENT
+BEGIN:VEVENT
+UID:war-20270317T1730@talks.birmingham.prototype
+DTSTAMP:20261219T075536Z
+DTSTART:20270317T173000Z
+DTEND:20270317T190000Z
+SUMMARY:War Studies seminar - Week 9\, Spring term 2027
+LOCATION:Arts Building
+DESCRIPTION:War Studies Seminar\n\nCatherine Scheybeler\, “Stealing Shipw
+ rights: How Spain built a new fleet using British shipwrights in the 18th 
+ Century”\n\nDetails: https://www.birmingham.ac.uk/events/war-studies-sem
+ inar-week-7-spring-term-2027-copy
+CATEGORIES:War Studies Seminar
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/war-studies-seminar-week-7-spring-t
+ erm-2027-copy
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//University of Birmingham Talks//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:War Studies seminar - Week 9\, Spring term 2027
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:war-20270317T1730@talks.birmingham.prototype
+DTSTAMP:20261219T075536Z
+DTSTART:20270317T173000Z
+DTEND:20270317T190000Z
+SUMMARY:War Studies seminar - Week 9\, Spring term 2027
+LOCATION:Arts Building
+DESCRIPTION:War Studies Seminar\n\nCatherine Scheybeler\, “Stealing Shipw
+ rights: How Spain built a new fleet using British shipwrights in the 18th 
+ Century”\n\nDetails: https://www.birmingham.ac.uk/events/war-studies-sem
+ inar-week-7-spring-term-2027-copy
+CATEGORIES:War Studies Seminar
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/war-studies-seminar-week-7-spring-t
+ erm-2027-copy
+END:VEVENT
+END:VCALENDAR

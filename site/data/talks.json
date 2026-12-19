@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T08:16:59Z",
+ "generated": "2026-12-19T07:55:36Z",
  "term": {
   "name": "Autumn term 2026",
   "start": "2026-09-21",
@@ -45,10 +45,10 @@
    "entry": "feed",
    "feedType": "uob",
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
-   "status": "ok",
+   "status": "quiet",
    "error": "",
    "termCount": 3,
-   "next": "2027-01-21T18:00:00"
+   "next": null
   },
   {
    "id": "war",
@@ -65,10 +65,10 @@
    "entry": "feed",
    "feedType": "uob",
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
-   "status": "quiet",
+   "status": "ok",
    "error": "",
    "termCount": 3,
-   "next": null
+   "next": "2027-01-27T17:30:00"
   },
   {
    "id": "lapworth",
@@ -758,7 +758,7 @@
    "feedUrl": "https://www.birmingham.ac.uk/events/sitemap.xml",
    "status": "quiet",
    "error": "",
-   "termCount": 2,
+   "termCount": 1,
    "next": null
   },
   {
@@ -1650,23 +1650,6 @@
    "id": "tp-20261119T1315"
   },
   {
-   "title": "Clock tower goes purple",
-   "speaker": "",
-   "start": "2026-11-19T17:00:00",
-   "end": "2026-11-19T22:00:00",
-   "location": "Chancellor's Court",
-   "online": false,
-   "description": "To celebrate Disability History Month, the clock tower will light up purple as part of #PositivelyPurple.",
-   "url": "https://www.birmingham.ac.uk/events/codebody-the-politics-of-entrapment",
-   "cancelled": false,
-   "series": "emotions",
-   "speaker_affiliation": "",
-   "source_key": "https://www.birmingham.ac.uk/events/codebody-the-politics-of-entrapment#2026-11-19T17:00",
-   "startUtc": "2026-11-19T17:00:00Z",
-   "endUtc": "2026-11-19T22:00:00Z",
-   "id": "emotions-20261119T1700"
-  },
-  {
    "title": "Debt and Power in the Digital Age",
    "speaker": "Yanis Varoufakis",
    "start": "2026-11-19T17:30:00",
@@ -2257,21 +2240,21 @@
    "id": "phiedu-20270120T1700"
   },
   {
-   "title": "Planning Your Legacy: Inheritance Tax, Wills and Charitable Giving",
-   "speaker": "Louise O’Brien",
-   "start": "2027-01-21T18:00:00",
-   "end": "2027-01-21T19:00:00",
-   "location": "",
-   "online": true,
-   "description": "Join our free webinar on wills, inheritance tax, pensions and legacy giving to help plan for the future and provide for the people and causes you care about.",
-   "url": "https://www.birmingham.ac.uk/events/portraits-of-hybridity-exploring-elite-identity-in-roman-egypt-through-the-fayum-mummy-portraits",
+   "title": "War Studies seminar - Week 2, Spring term 2027",
+   "speaker": "",
+   "start": "2027-01-27T17:30:00",
+   "end": "2027-01-27T19:00:00",
+   "location": "Arts Building",
+   "online": false,
+   "description": "Ashlee Godwin, “Reflections on UK national security in a volatile age: a personal perspective”",
+   "url": "https://www.birmingham.ac.uk/events/war-studies-seminars",
    "cancelled": false,
-   "series": "caha",
-   "speaker_affiliation": "Birmingham",
-   "source_key": "https://www.birmingham.ac.uk/events/portraits-of-hybridity-exploring-elite-identity-in-roman-egypt-through-the-fayum-mummy-portraits#2027-01-21T18:00",
-   "startUtc": "2027-01-21T18:00:00Z",
-   "endUtc": "2027-01-21T19:00:00Z",
-   "id": "caha-20270121T1800"
+   "series": "war",
+   "speaker_affiliation": "",
+   "source_key": "https://www.birmingham.ac.uk/events/war-studies-seminars#2027-01-27T17:30",
+   "startUtc": "2027-01-27T17:30:00Z",
+   "endUtc": "2027-01-27T19:00:00Z",
+   "id": "war-20270127T1730"
   },
   {
    "title": "Birmingham Popular Maths Lecture - Is Maths in crisis?  AI and the future of problem solving.",
@@ -2307,6 +2290,40 @@
    "startUtc": "2027-02-02T19:30:00Z",
    "endUtc": "2027-02-02T20:30:00Z",
    "id": "iop-20270202T1930"
+  },
+  {
+   "title": "War Studies seminar - Week 3, Spring term 2027",
+   "speaker": "",
+   "start": "2027-02-03T17:30:00",
+   "end": "2027-02-03T19:00:00",
+   "location": "Arts Building",
+   "online": false,
+   "description": "Bob Watt, “In Defence of Historical Minutiae: The Significance of the Victorio Campaign 1879-1881 and the ‘Big’ Historic Questions”",
+   "url": "https://www.birmingham.ac.uk/events/war-studies-seminar-week-2-spring-term-2027-copy",
+   "cancelled": false,
+   "series": "war",
+   "speaker_affiliation": "",
+   "source_key": "https://www.birmingham.ac.uk/events/war-studies-seminar-week-2-spring-term-2027-copy#2027-02-03T17:30",
+   "startUtc": "2027-02-03T17:30:00Z",
+   "endUtc": "2027-02-03T19:00:00Z",
+   "id": "war-20270203T1730"
+  },
+  {
+   "title": "War Studies seminar - Week 4, Spring term 2027",
+   "speaker": "",
+   "start": "2027-02-10T17:30:00",
+   "end": "2027-02-10T19:00:00",
+   "location": "Arts Building",
+   "online": false,
+   "description": "Nicholas Morton, “The Military History of the Crusader States Examined as a Struggle Between Nomadic and Agricultural Societies.\"",
+   "url": "https://www.birmingham.ac.uk/events/war-studies-seminar-week-2-spring-term-2027-copy-1",
+   "cancelled": false,
+   "series": "war",
+   "speaker_affiliation": "",
+   "source_key": "https://www.birmingham.ac.uk/events/war-studies-seminar-week-2-spring-term-2027-copy-1#2027-02-10T17:30",
+   "startUtc": "2027-02-10T17:30:00Z",
+   "endUtc": "2027-02-10T19:00:00Z",
+   "id": "war-20270210T1730"
   },
   {
    "title": "Bringing Birmingham to You: Everyday habits, extraordinary effects: the science of living well",
@@ -2359,6 +2376,40 @@
    "startUtc": "2027-03-02T19:30:00Z",
    "endUtc": "2027-03-02T20:30:00Z",
    "id": "iop-20270302T1930"
+  },
+  {
+   "title": "War Studies seminar - Week 7, Spring term 2027",
+   "speaker": "",
+   "start": "2027-03-03T17:30:00",
+   "end": "2027-03-03T19:00:00",
+   "location": "Arts Building",
+   "online": false,
+   "description": "Adam Dighton, “The Development of Military History in Britain: Writing and Studying War, 1815–1914”",
+   "url": "https://www.birmingham.ac.uk/events/war-studies-seminar-week-4-spring-term-2027-copy",
+   "cancelled": false,
+   "series": "war",
+   "speaker_affiliation": "",
+   "source_key": "https://www.birmingham.ac.uk/events/war-studies-seminar-week-4-spring-term-2027-copy#2027-03-03T17:30",
+   "startUtc": "2027-03-03T17:30:00Z",
+   "endUtc": "2027-03-03T19:00:00Z",
+   "id": "war-20270303T1730"
+  },
+  {
+   "title": "War Studies seminar - Week 9, Spring term 2027",
+   "speaker": "",
+   "start": "2027-03-17T17:30:00",
+   "end": "2027-03-17T19:00:00",
+   "location": "Arts Building",
+   "online": false,
+   "description": "Catherine Scheybeler, “Stealing Shipwrights: How Spain built a new fleet using British shipwrights in the 18th Century”",
+   "url": "https://www.birmingham.ac.uk/events/war-studies-seminar-week-7-spring-term-2027-copy",
+   "cancelled": false,
+   "series": "war",
+   "speaker_affiliation": "",
+   "source_key": "https://www.birmingham.ac.uk/events/war-studies-seminar-week-7-spring-term-2027-copy#2027-03-17T17:30",
+   "startUtc": "2027-03-17T17:30:00Z",
+   "endUtc": "2027-03-17T19:00:00Z",
+   "id": "war-20270317T1730"
   },
   {
    "title": "The art of covert no-saying: a new typology of educational resistance",

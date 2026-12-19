@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//University of Birmingham Talks//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:War Studies seminar - Week 7\, Spring term 2027
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:war-20270303T1730@talks.birmingham.prototype
+DTSTAMP:20261219T075536Z
+DTSTART:20270303T173000Z
+DTEND:20270303T190000Z
+SUMMARY:War Studies seminar - Week 7\, Spring term 2027
+LOCATION:Arts Building
+DESCRIPTION:War Studies Seminar\n\nAdam Dighton\, “The Development of Mil
+ itary History in Britain: Writing and Studying War\, 1815–1914”\n\nDet
+ ails: https://www.birmingham.ac.uk/events/war-studies-seminar-week-4-sprin
+ g-term-2027-copy
+CATEGORIES:War Studies Seminar
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/war-studies-seminar-week-4-spring-t
+ erm-2027-copy
+END:VEVENT
+END:VCALENDAR

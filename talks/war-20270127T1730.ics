@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//University of Birmingham Talks//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:War Studies seminar - Week 2\, Spring term 2027
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:war-20270127T1730@talks.birmingham.prototype
+DTSTAMP:20261219T075536Z
+DTSTART:20270127T173000Z
+DTEND:20270127T190000Z
+SUMMARY:War Studies seminar - Week 2\, Spring term 2027
+LOCATION:Arts Building
+DESCRIPTION:War Studies Seminar\n\nAshlee Godwin\, “Reflections on UK nat
+ ional security in a volatile age: a personal perspective”\n\nDetails: ht
+ tps://www.birmingham.ac.uk/events/war-studies-seminars
+CATEGORIES:War Studies Seminar
+STATUS:CONFIRMED
+URL:https://www.birmingham.ac.uk/events/war-studies-seminars
+END:VEVENT
+END:VCALENDAR
